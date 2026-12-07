@@ -3,7 +3,7 @@ format = 1
 [package]
 id = "springer-nature"
 kind = "template"
-version = "1.0.0"
+version = "1.1.0"
 license = "MIT"
 authors = ["Giovanni Ahumada"]
 order = 30

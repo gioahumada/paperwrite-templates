@@ -4,6 +4,7 @@ subtitle: Evidence from a two-year field campaign
 author:
   - name: María González
     email: m.gonzalez@university.edu
+    orcid: 0000-0002-1825-0097
     corresponding: true
     affiliations:
       - name: University of Example
@@ -16,4 +17,5 @@ author:
         city: Lisbon
         country: Portugal
 keywords: [urban heat island, green roofs, surface temperature]
+date: 2026-12-07
 ---

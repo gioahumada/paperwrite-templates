@@ -1,1 +1,1 @@
-Software engineer with six years building data tools for research teams. I turn messy workflows into reliable, documented software.
+Software engineer with six years building data tools for research teams. I turn messy workflows into reliable, documented software. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.

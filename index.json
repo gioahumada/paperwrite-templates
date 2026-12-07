@@ -4,7 +4,7 @@
     {
       "id": "blank",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Blank",
         "es": "En blanco"
@@ -26,13 +26,13 @@
       "order": 0,
       "path": "templates/blank",
       "preview": "templates/blank/preview.svg",
-      "sha256": "a7d7e3d0ca70ce8144edd83cd66cd108bb9c95146279673ddfa12239ffcf8396",
-      "size": 767339
+      "sha256": "32a4b8eb201169805f435e755e5f26b6b292e24a5c832e763d14b5be3c70cf76",
+      "size": 799715
     },
     {
       "id": "ieee",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "IEEE",
         "es": "IEEE"
@@ -66,13 +66,13 @@
       "order": 10,
       "path": "templates/ieee",
       "preview": "templates/ieee/preview.svg",
-      "sha256": "e50f9498a71d16ea25c26334d64f906b2e189dcbeeed337bc9624c3381c39e92",
-      "size": 929064
+      "sha256": "02c547222c691a7acd7345227c9add52e16fbafcb9473fbec898d5469a247610",
+      "size": 1075146
     },
     {
       "id": "elsevier",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Elsevier",
         "es": "Elsevier"
@@ -120,13 +120,13 @@
       "order": 20,
       "path": "templates/elsevier",
       "preview": "templates/elsevier/preview.svg",
-      "sha256": "095baf6fe51b26c107233758e23c04c6548b0676ff0a2bbc2f2c834bb4704d7a",
-      "size": 924899
+      "sha256": "7a83e33202d2284c1fd671fdce080c363cba5329f2003f124877bbccd383b441",
+      "size": 961172
     },
     {
       "id": "springer-nature",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Springer Nature",
         "es": "Springer Nature"
@@ -159,13 +159,13 @@
       "order": 30,
       "path": "templates/springer-nature",
       "preview": "templates/springer-nature/preview.svg",
-      "sha256": "88172bba65d7f2ecda603107db369b70e14dc9977129fc4dbe5b00d748e1985e",
-      "size": 526052
+      "sha256": "1efa368c41ad48e46c0d126bb41b48b76c29b8198ab5e7b128aa306d32d50948",
+      "size": 695696
     },
     {
       "id": "mdpi",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "MDPI",
         "es": "MDPI"
@@ -197,13 +197,13 @@
       "order": 40,
       "path": "templates/mdpi",
       "preview": "templates/mdpi/preview.svg",
-      "sha256": "8a5b6399d910964585e6f4df36925d54f0312b5e378fece0b95c3d2f762872d5",
-      "size": 794619
+      "sha256": "455c9d17fa57aed8e2979899d17c256a5483910057f4a7c6d53c36a683a5da47",
+      "size": 906038
     },
     {
       "id": "resume",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Résumé",
         "es": "Currículum"
@@ -242,8 +242,8 @@
       "order": 50,
       "path": "templates/resume",
       "preview": "templates/resume/preview.svg",
-      "sha256": "f2808a72d31cf07d1491cfe4c115359c2abbc1000c377e87f41e22ee698a2eda",
-      "size": 410558
+      "sha256": "5f1c3d109ccab5f2ee50f13eeed70818c526c53e73ee3a9ff564909e04890e95",
+      "size": 435223
     }
   ]
 }
