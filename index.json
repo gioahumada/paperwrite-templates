@@ -25,9 +25,9 @@
       "credits": [],
       "order": 0,
       "path": "templates/blank",
-      "preview": null,
-      "sha256": "1e9485b4ba97519c3b076577485cc933bff71d5143f60e04e69fe9aa9a9183f9",
-      "size": 7049
+      "preview": "templates/blank/preview.svg",
+      "sha256": "dad4054ba1186b8a56c56ea581e16f6a90debd0611533e86f1ecda5169adc5b9",
+      "size": 404800
     },
     {
       "id": "ieee",
@@ -65,9 +65,9 @@
       ],
       "order": 10,
       "path": "templates/ieee",
-      "preview": null,
-      "sha256": "67455807934b3b2be55f3e144cd6a0e3351064e83733ca75d7a400847c2bcf83",
-      "size": 15391
+      "preview": "templates/ieee/preview.svg",
+      "sha256": "398b61dd0ffb3212d4a632a418cd00c2ea05e4e31538b12f8e968b710347df03",
+      "size": 431946
     },
     {
       "id": "elsevier",
@@ -119,9 +119,9 @@
       ],
       "order": 20,
       "path": "templates/elsevier",
-      "preview": null,
-      "sha256": "f4e52b9c4a98e1e12c2f718fc743d21eb5b923e9c6e19027d3c521ff5a8af400",
-      "size": 476872
+      "preview": "templates/elsevier/preview.svg",
+      "sha256": "6f84798e195faf228355c53787594014a28b7461464a4f8eb04be60d3bd52a9d",
+      "size": 704104
     },
     {
       "id": "springer-nature",
@@ -158,9 +158,9 @@
       ],
       "order": 30,
       "path": "templates/springer-nature",
-      "preview": null,
-      "sha256": "07907f82eb405128c6f79ba49f258ef8c823bc03c6dd89f22528c8d9a086282f",
-      "size": 15654
+      "preview": "templates/springer-nature/preview.svg",
+      "sha256": "6d2b970b1df9df532b873ba966a65b36499ece23727002103bdf57e2df9b126a",
+      "size": 282823
     },
     {
       "id": "mdpi",
@@ -196,9 +196,9 @@
       ],
       "order": 40,
       "path": "templates/mdpi",
-      "preview": null,
-      "sha256": "52f9394c43352bcc03544c3b2ab50e10540a325b7fdda145797e79edd6bf4f89",
-      "size": 18969
+      "preview": "templates/mdpi/preview.svg",
+      "sha256": "4396b52e75dc8e767dac2f4d99c2e7783bab0e22da6d33df6ec69f62b37c8ea5",
+      "size": 382883
     },
     {
       "id": "resume",
@@ -241,9 +241,9 @@
       ],
       "order": 50,
       "path": "templates/resume",
-      "preview": null,
-      "sha256": "f26fa181d5e950c2bbc85e2a913055bf743ae3195b185e54c639e435525ac8cf",
-      "size": 49783
+      "preview": "templates/resume/preview.svg",
+      "sha256": "81341b613622cbf25cf0267e17645c1ce21473c31aba88c3446e5cdb6b675c30",
+      "size": 195570
     }
   ]
 }
