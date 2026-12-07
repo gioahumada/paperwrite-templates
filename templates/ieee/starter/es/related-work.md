@@ -1,0 +1,1 @@
+Protocolos de agrupamiento como LEACH rotan los jefes de grupo para repartir la carga [@heinzelman2000]. Suponen que todo nodo alcanza el sumidero, lo que falla en despliegues grandes. Nuestro enfoque mantiene rutas de varios saltos y las adapta.

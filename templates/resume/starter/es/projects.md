@@ -1,0 +1,2 @@
+- **paperkit**: herramienta de línea de comandos para armar artículos desde Markdown, usada por más de 2000 personas.
+- **tidyflow**: biblioteca para validar flujos de datos de investigación.

@@ -1,0 +1,1 @@
+Battery-powered sensor nodes spend most of their energy on radio transmission. We propose a routing scheme that balances residual energy across the network by choosing relays with a cost that grows as their battery drains. In simulations with 200 nodes, the scheme extends network lifetime by 27% over a shortest-path baseline while keeping delivery above 98%.

@@ -1,0 +1,2 @@
+- **paperkit**: a command-line tool to build papers from Markdown, used by 2000+ people.
+- **tidyflow**: a library to validate research data pipelines.

@@ -1,0 +1,1 @@
+Se recolectaron frutos de cuatro especies en plena madurez, se liofilizaron y se extrajeron en metanol al 80 %. La capacidad antioxidante se midió con el ensayo DPPH [@brand1995] y los polifenoles totales con el método de Folin–Ciocalteu. Todas las mediciones se hicieron en triplicado.

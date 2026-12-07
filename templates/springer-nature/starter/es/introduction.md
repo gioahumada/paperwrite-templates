@@ -1,0 +1,1 @@
+Desde que Korteweg y de Vries describieron las ondas largas en canales [@korteweg1895], las ondas solitarias son un paradigma de la física no lineal [@whitham1974]. Sin embargo, su estabilidad sobre fondos irregulares se conoce sobre todo por la teoría.

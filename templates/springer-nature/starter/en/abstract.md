@@ -1,0 +1,1 @@
+Solitary waves keep their shape over flat beds, but real channels are uneven. Combining flume experiments with numerical solutions of a variable-depth Korteweg–de Vries equation, we show that two solitary waves still emerge intact from a head-on collision over a sloping bed, with a phase shift that grows with the slope.

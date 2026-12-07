@@ -9,7 +9,9 @@ kind is `template`. Kinds added later keep `[package]` as it is and add their ow
   package.toml      the manifest (required)
   LICENSE           the license of this package (required)
   preview.svg       its first page, as the store shows it (optional; generated when absent)
+  preview.es.svg    the same in another language (optional)
   preview.png       a picture that replaces the generated preview (optional)
+  starter/<lang>/   example text for the starter sheets, English required
   typst/            the template's Typst files; `template.entry` points into it
   packages/         Typst packages it imports, as `preview/<name>-<version>/`
   fonts/            fonts it needs beyond the app's (optional)
@@ -61,10 +63,22 @@ recommended = ["authors"]       # export warns without them
 
 [[template.starter]]            # the sheets of a project made from the template, in order
 sheet = "cover"                 # cover, abstract, contents, figures, tables, references
+text = "cover.md"               # its example text, in starter/<lang>/ (optional)
 
 [[template.starter]]
-title = { en = "Introduction", es = "Introducción" }   # a blank sheet with this title
+title = { en = "Methods", es = "Métodos" }   # a blank sheet with this title
+text = "methods.md"
+
+[[template.starter]]
+title = { en = "Participants", es = "Participantes" }
+level = 2                       # a subsection of the sheet before (up to 3)
+text = "participants.md"
 ```
+
+Example texts are the sheets' files as the app writes them: the cover's and the
+References' are YAML front matter (title, authors, keywords; `references` in CSL), the
+others Markdown without their title. Every work they cite must be in the References.
+Give each template an outline and examples that suit what it's for.
 
 The entry exports `template(title, subtitle, authors, affiliations, keywords, date,
 abstract, lang, body)`:

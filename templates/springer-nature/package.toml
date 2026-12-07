@@ -34,21 +34,38 @@ recommended = ["authors", "abstract", "keywords"]
 
 [[template.starter]]
 sheet = "cover"
+text = "cover.md"
 
 [[template.starter]]
 sheet = "abstract"
+text = "abstract.md"
 
 [[template.starter]]
 title = { en = "Introduction", es = "Introducción" }
-
-[[template.starter]]
-title = { en = "Methods", es = "Métodos" }
+text = "introduction.md"
 
 [[template.starter]]
 title = { en = "Results", es = "Resultados" }
+text = "results.md"
+
+[[template.starter]]
+title = { en = "Collisions keep the waves intact", es = "Los choques mantienen las ondas intactas" }
+level = 2
+text = "intact.md"
+
+[[template.starter]]
+title = { en = "The phase shift grows with slope", es = "El desfase crece con la pendiente" }
+level = 2
+text = "phase-shift.md"
 
 [[template.starter]]
 title = { en = "Discussion", es = "Discusión" }
+text = "discussion.md"
+
+[[template.starter]]
+title = { en = "Methods", es = "Métodos" }
+text = "methods.md"
 
 [[template.starter]]
 sheet = "references"
+text = "references.md"

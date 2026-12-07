@@ -1,0 +1,1 @@
+Las ondas solitarias conservan su forma sobre fondos planos, pero los canales reales son irregulares. Combinando experimentos en canal con soluciones numéricas de una ecuación de Korteweg–de Vries de profundidad variable, mostramos que dos ondas solitarias salen intactas de un choque frontal sobre un fondo inclinado, con un desfase que crece con la pendiente.

@@ -1,0 +1,1 @@
+El enfriamiento superficial coincide con estudios de laboratorio, mientras que el del aire es menor porque el calor se mezcla rápido sobre el techo. El riego no se controló, lo que podría explicar parte de la variación entre pares.

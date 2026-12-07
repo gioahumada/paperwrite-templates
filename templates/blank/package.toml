@@ -28,6 +28,29 @@ recommended = []
 
 [[template.starter]]
 sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+sheet = "contents"
 
 [[template.starter]]
 title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
+
+[[template.starter]]
+title = { en = "Development", es = "Desarrollo" }
+text = "development.md"
+
+[[template.starter]]
+title = { en = "First topic", es = "Primer tema" }
+level = 2
+text = "first-topic.md"
+
+[[template.starter]]
+title = { en = "Second topic", es = "Segundo tema" }
+level = 2
+text = "second-topic.md"
+
+[[template.starter]]
+title = { en = "Conclusions", es = "Conclusiones" }
+text = "conclusions.md"

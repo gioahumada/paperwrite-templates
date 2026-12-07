@@ -1,0 +1,1 @@
+Los berries nativos son una fuente prometedora de polifenoles. Comparamos la capacidad antioxidante de cuatro especies recolectadas en tres localidades. El maqui mostró la mayor capacidad, 2,5 veces la del arándano, y los polifenoles totales explicaron el 81 % de la variación entre muestras. Estos resultados respaldan el uso de berries nativos en alimentos funcionales.

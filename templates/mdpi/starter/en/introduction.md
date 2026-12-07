@@ -1,0 +1,1 @@
+Polyphenol-rich fruits are linked to lower oxidative stress [@kalt2001]. Southern Chile hosts several native berries whose composition is still poorly described. This study measures their antioxidant capacity with a standard radical assay and relates it to their polyphenol content.

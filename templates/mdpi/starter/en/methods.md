@@ -1,0 +1,1 @@
+Fruits of four species were collected at full ripeness, freeze-dried, and extracted in 80% methanol. Antioxidant capacity was measured with the DPPH assay [@brand1995] and total polyphenols with the Folin–Ciocalteu method. All measurements were made in triplicate.

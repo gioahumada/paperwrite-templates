@@ -1,0 +1,1 @@
+Los experimentos se hicieron en un canal de 30 m con un generador de olas de pistón y ocho sensores de nivel. Las simulaciones resolvieron una ecuación de Korteweg–de Vries cuyos coeficientes varían con la profundidad local, con un método pseudoespectral de 4096 modos.

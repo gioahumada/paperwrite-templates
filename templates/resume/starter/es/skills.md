@@ -1,0 +1,3 @@
+- **Lenguajes:** Python, Rust, TypeScript, SQL
+- **Herramientas:** Git, Docker, PostgreSQL, CI/CD
+- **Idiomas:** español (nativo), inglés (C1)

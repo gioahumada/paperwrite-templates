@@ -40,15 +40,24 @@ recommended = []
 
 [[template.starter]]
 sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+title = { en = "Profile", es = "Perfil" }
+text = "profile.md"
 
 [[template.starter]]
 title = { en = "Experience", es = "Experiencia" }
+text = "experience.md"
 
 [[template.starter]]
 title = { en = "Education", es = "Formación" }
+text = "education.md"
 
 [[template.starter]]
 title = { en = "Projects", es = "Proyectos" }
+text = "projects.md"
 
 [[template.starter]]
 title = { en = "Skills", es = "Habilidades" }
+text = "skills.md"

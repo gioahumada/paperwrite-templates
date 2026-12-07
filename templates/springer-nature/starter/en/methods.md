@@ -1,0 +1,1 @@
+Experiments were run in a 30 m flume with a piston wavemaker and eight wave gauges. Simulations solved a Korteweg–de Vries equation whose coefficients vary with the local depth, using a pseudo-spectral method with 4096 modes.

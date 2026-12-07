@@ -26,8 +26,8 @@
       "order": 0,
       "path": "templates/blank",
       "preview": "templates/blank/preview.svg",
-      "sha256": "dad4054ba1186b8a56c56ea581e16f6a90debd0611533e86f1ecda5169adc5b9",
-      "size": 404800
+      "sha256": "a7d7e3d0ca70ce8144edd83cd66cd108bb9c95146279673ddfa12239ffcf8396",
+      "size": 767339
     },
     {
       "id": "ieee",
@@ -66,8 +66,8 @@
       "order": 10,
       "path": "templates/ieee",
       "preview": "templates/ieee/preview.svg",
-      "sha256": "398b61dd0ffb3212d4a632a418cd00c2ea05e4e31538b12f8e968b710347df03",
-      "size": 431946
+      "sha256": "e50f9498a71d16ea25c26334d64f906b2e189dcbeeed337bc9624c3381c39e92",
+      "size": 929064
     },
     {
       "id": "elsevier",
@@ -120,8 +120,8 @@
       "order": 20,
       "path": "templates/elsevier",
       "preview": "templates/elsevier/preview.svg",
-      "sha256": "6f84798e195faf228355c53787594014a28b7461464a4f8eb04be60d3bd52a9d",
-      "size": 704104
+      "sha256": "095baf6fe51b26c107233758e23c04c6548b0676ff0a2bbc2f2c834bb4704d7a",
+      "size": 924899
     },
     {
       "id": "springer-nature",
@@ -159,8 +159,8 @@
       "order": 30,
       "path": "templates/springer-nature",
       "preview": "templates/springer-nature/preview.svg",
-      "sha256": "6d2b970b1df9df532b873ba966a65b36499ece23727002103bdf57e2df9b126a",
-      "size": 282823
+      "sha256": "88172bba65d7f2ecda603107db369b70e14dc9977129fc4dbe5b00d748e1985e",
+      "size": 526052
     },
     {
       "id": "mdpi",
@@ -197,8 +197,8 @@
       "order": 40,
       "path": "templates/mdpi",
       "preview": "templates/mdpi/preview.svg",
-      "sha256": "4396b52e75dc8e767dac2f4d99c2e7783bab0e22da6d33df6ec69f62b37c8ea5",
-      "size": 382883
+      "sha256": "8a5b6399d910964585e6f4df36925d54f0312b5e378fece0b95c3d2f762872d5",
+      "size": 794619
     },
     {
       "id": "resume",
@@ -242,8 +242,8 @@
       "order": 50,
       "path": "templates/resume",
       "preview": "templates/resume/preview.svg",
-      "sha256": "81341b613622cbf25cf0267e17645c1ce21473c31aba88c3446e5cdb6b675c30",
-      "size": 195570
+      "sha256": "f2808a72d31cf07d1491cfe4c115359c2abbc1000c377e87f41e22ee698a2eda",
+      "size": 410558
     }
   ]
 }

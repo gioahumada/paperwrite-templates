@@ -1,0 +1,1 @@
+The surface cooling matches laboratory studies, while the air cooling is smaller because heat mixes quickly above the roof. Irrigation was not controlled, which may explain part of the variation between pairs.

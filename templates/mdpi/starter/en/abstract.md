@@ -1,0 +1,1 @@
+Native berries are a promising source of polyphenols. We compared the antioxidant capacity of four species collected in three locations. Maqui showed the highest capacity, 2.5 times that of blueberry, and total polyphenols explained 81% of the variation between samples. These results support the use of native berries in functional foods.

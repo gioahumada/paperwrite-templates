@@ -1,0 +1,1 @@
+Las frutas ricas en polifenoles se asocian a menor estrés oxidativo [@kalt2001]. El sur de Chile alberga varios berries nativos cuya composición aún está poco descrita. Este estudio mide su capacidad antioxidante con un ensayo de radicales estándar y la relaciona con su contenido de polifenoles.

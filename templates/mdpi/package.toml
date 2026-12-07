@@ -34,21 +34,40 @@ recommended = ["authors", "affiliations", "abstract", "keywords"]
 
 [[template.starter]]
 sheet = "cover"
+text = "cover.md"
 
 [[template.starter]]
 sheet = "abstract"
+text = "abstract.md"
 
 [[template.starter]]
 title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
 
 [[template.starter]]
-title = { en = "Methods", es = "Métodos" }
+title = { en = "Materials and Methods", es = "Materiales y métodos" }
+text = "methods.md"
 
 [[template.starter]]
 title = { en = "Results", es = "Resultados" }
+text = "results.md"
 
 [[template.starter]]
 title = { en = "Discussion", es = "Discusión" }
+text = "discussion.md"
+
+[[template.starter]]
+title = { en = "Conclusions", es = "Conclusiones" }
+text = "conclusions.md"
+
+[[template.starter]]
+title = { en = "Funding", es = "Financiamiento" }
+text = "funding.md"
+
+[[template.starter]]
+title = { en = "Conflicts of Interest", es = "Conflictos de interés" }
+text = "conflicts.md"
 
 [[template.starter]]
 sheet = "references"
+text = "references.md"

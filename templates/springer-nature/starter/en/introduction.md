@@ -1,0 +1,1 @@
+Since Korteweg and de Vries described long waves in canals [@korteweg1895], solitary waves have become a paradigm of nonlinear physics [@whitham1974]. Their stability over uneven beds, however, is known mainly from theory.

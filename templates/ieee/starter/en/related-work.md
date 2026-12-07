@@ -1,0 +1,1 @@
+Clustering protocols such as LEACH rotate cluster heads to spread the load [@heinzelman2000]. They assume every node can reach the sink, which fails in large deployments. Our approach keeps multi-hop paths and adapts them instead.
