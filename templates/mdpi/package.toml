@@ -1,0 +1,54 @@
+format = 1
+
+[package]
+id = "mdpi"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 40
+tags = ["article", "journal", "multidisciplinary", "open-access"]
+
+[package.name]
+en = "MDPI"
+es = "MDPI"
+
+[package.description]
+en = "An article in the style of MDPI journals, with the citation in the margin."
+es = "Un artículo al estilo de las revistas MDPI, con la cita en el margen."
+
+[[package.credits]]
+name = "splendid-mdpi"
+authors = ["James R. Swift"]
+url = "https://github.com/JamesxX/splendid-mdpi"
+license = "Unlicense"
+
+[template]
+entry = "typst/template.typ"
+citations = "multidisciplinary-digital-publishing-institute"
+lists = false
+
+[template.details]
+required = ["title"]
+recommended = ["authors", "affiliations", "abstract", "keywords"]
+
+[[template.starter]]
+sheet = "cover"
+
+[[template.starter]]
+sheet = "abstract"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+
+[[template.starter]]
+title = { en = "Methods", es = "Métodos" }
+
+[[template.starter]]
+title = { en = "Results", es = "Resultados" }
+
+[[template.starter]]
+title = { en = "Discussion", es = "Discusión" }
+
+[[template.starter]]
+sheet = "references"

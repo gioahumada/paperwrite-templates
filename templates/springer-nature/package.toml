@@ -1,0 +1,54 @@
+format = 1
+
+[package]
+id = "springer-nature"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 30
+tags = ["article", "journal", "science", "mathematics", "physics"]
+
+[package.name]
+en = "Springer Nature"
+es = "Springer Nature"
+
+[package.description]
+en = "A Springer Nature journal submission, one column."
+es = "Un envío a revistas de Springer Nature, a una columna."
+
+[[package.credits]]
+name = "stellar-springer-nature"
+authors = ["Sharif Haason"]
+url = "https://github.com/sharifhsn/stellar-springer-nature"
+license = "MIT-0"
+
+[template]
+entry = "typst/template.typ"
+citations = "springer-mathphys"
+lists = false
+
+[template.details]
+required = ["title", "affiliations"]
+recommended = ["authors", "abstract", "keywords"]
+
+[[template.starter]]
+sheet = "cover"
+
+[[template.starter]]
+sheet = "abstract"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+
+[[template.starter]]
+title = { en = "Methods", es = "Métodos" }
+
+[[template.starter]]
+title = { en = "Results", es = "Resultados" }
+
+[[template.starter]]
+title = { en = "Discussion", es = "Discusión" }
+
+[[template.starter]]
+sheet = "references"

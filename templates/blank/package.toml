@@ -1,0 +1,33 @@
+format = 1
+
+[package]
+id = "blank"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 0
+tags = ["article", "minimal", "general"]
+
+[package.name]
+en = "Blank"
+es = "En blanco"
+
+[package.description]
+en = "A modern A4 document in Inter: a clean title block, the abstract in a panel, and the contents and lists where the project has them."
+es = "Un documento A4 moderno en Inter: un título limpio, el resumen en un recuadro y el índice y las listas donde el proyecto las tenga."
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = true
+
+[template.details]
+required = ["title"]
+recommended = []
+
+[[template.starter]]
+sheet = "cover"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }

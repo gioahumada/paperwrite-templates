@@ -1,0 +1,54 @@
+format = 1
+
+[package]
+id = "resume"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 50
+tags = ["resume", "career", "ats"]
+
+[package.name]
+en = "Résumé"
+es = "Currículum"
+
+[package.description]
+en = "A plain one-column résumé that applicant tracking systems read well: your name and contact from the cover, each section as a ruled heading."
+es = "Un currículum sobrio a una columna que los sistemas de selección leen bien: tu nombre y contacto desde la portada, cada sección con un título subrayado."
+
+[[package.credits]]
+name = "basic-resume"
+authors = ["Stephen Xu"]
+url = "https://github.com/stuxf/basic-typst-resume-template"
+license = "Unlicense"
+
+[[package.credits]]
+name = "scienceicons"
+authors = ["rowanc1"]
+url = "https://github.com/continuous-foundation/scienceicons"
+license = "MIT"
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = false
+
+[template.details]
+required = ["authors"]
+recommended = []
+
+[[template.starter]]
+sheet = "cover"
+
+[[template.starter]]
+title = { en = "Experience", es = "Experiencia" }
+
+[[template.starter]]
+title = { en = "Education", es = "Formación" }
+
+[[template.starter]]
+title = { en = "Projects", es = "Proyectos" }
+
+[[template.starter]]
+title = { en = "Skills", es = "Habilidades" }

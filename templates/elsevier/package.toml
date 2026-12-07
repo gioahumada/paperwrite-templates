@@ -1,0 +1,66 @@
+format = 1
+
+[package]
+id = "elsevier"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 20
+tags = ["article", "journal", "preprint", "science"]
+
+[package.name]
+en = "Elsevier"
+es = "Elsevier"
+
+[package.description]
+en = "A preprint for Elsevier journals, one column."
+es = "Un preprint para revistas de Elsevier, a una columna."
+
+[[package.credits]]
+name = "elsearticle"
+authors = ["Mathieu Aucejo"]
+url = "https://github.com/maucejo/elsearticle"
+license = "MIT"
+
+[[package.credits]]
+name = "equate"
+authors = ["Eric Biedert"]
+url = "https://github.com/EpicEricEE/typst-equate"
+license = "MIT"
+
+[[package.credits]]
+name = "subpar"
+authors = ["tinger"]
+url = "https://github.com/tingerrr/subpar"
+license = "MIT"
+
+[template]
+entry = "typst/template.typ"
+citations = "elsevier-harvard"
+lists = false
+
+[template.details]
+required = ["title"]
+recommended = ["authors", "affiliations", "abstract", "keywords"]
+
+[[template.starter]]
+sheet = "cover"
+
+[[template.starter]]
+sheet = "abstract"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+
+[[template.starter]]
+title = { en = "Methods", es = "Métodos" }
+
+[[template.starter]]
+title = { en = "Results", es = "Resultados" }
+
+[[template.starter]]
+title = { en = "Discussion", es = "Discusión" }
+
+[[template.starter]]
+sheet = "references"

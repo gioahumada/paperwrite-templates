@@ -1,0 +1,249 @@
+{
+  "format": 1,
+  "items": [
+    {
+      "id": "blank",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "Blank",
+        "es": "En blanco"
+      },
+      "description": {
+        "en": "A modern A4 document in Inter: a clean title block, the abstract in a panel, and the contents and lists where the project has them.",
+        "es": "Un documento A4 moderno en Inter: un título limpio, el resumen en un recuadro y el índice y las listas donde el proyecto las tenga."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "article",
+        "minimal",
+        "general"
+      ],
+      "credits": [],
+      "order": 0,
+      "path": "templates/blank",
+      "preview": null,
+      "sha256": "1e9485b4ba97519c3b076577485cc933bff71d5143f60e04e69fe9aa9a9183f9",
+      "size": 7049
+    },
+    {
+      "id": "ieee",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "IEEE",
+        "es": "IEEE"
+      },
+      "description": {
+        "en": "Two columns in the style of IEEE conferences and journals.",
+        "es": "Dos columnas al estilo de las conferencias y revistas IEEE."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "article",
+        "conference",
+        "journal",
+        "two-columns",
+        "engineering",
+        "computer-science"
+      ],
+      "credits": [
+        {
+          "name": "charged-ieee",
+          "authors": [
+            "Typst GmbH"
+          ],
+          "url": "https://github.com/typst/templates",
+          "license": "MIT-0"
+        }
+      ],
+      "order": 10,
+      "path": "templates/ieee",
+      "preview": null,
+      "sha256": "67455807934b3b2be55f3e144cd6a0e3351064e83733ca75d7a400847c2bcf83",
+      "size": 15391
+    },
+    {
+      "id": "elsevier",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "Elsevier",
+        "es": "Elsevier"
+      },
+      "description": {
+        "en": "A preprint for Elsevier journals, one column.",
+        "es": "Un preprint para revistas de Elsevier, a una columna."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "article",
+        "journal",
+        "preprint",
+        "science"
+      ],
+      "credits": [
+        {
+          "name": "elsearticle",
+          "authors": [
+            "Mathieu Aucejo"
+          ],
+          "url": "https://github.com/maucejo/elsearticle",
+          "license": "MIT"
+        },
+        {
+          "name": "equate",
+          "authors": [
+            "Eric Biedert"
+          ],
+          "url": "https://github.com/EpicEricEE/typst-equate",
+          "license": "MIT"
+        },
+        {
+          "name": "subpar",
+          "authors": [
+            "tinger"
+          ],
+          "url": "https://github.com/tingerrr/subpar",
+          "license": "MIT"
+        }
+      ],
+      "order": 20,
+      "path": "templates/elsevier",
+      "preview": null,
+      "sha256": "f4e52b9c4a98e1e12c2f718fc743d21eb5b923e9c6e19027d3c521ff5a8af400",
+      "size": 476872
+    },
+    {
+      "id": "springer-nature",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "Springer Nature",
+        "es": "Springer Nature"
+      },
+      "description": {
+        "en": "A Springer Nature journal submission, one column.",
+        "es": "Un envío a revistas de Springer Nature, a una columna."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "article",
+        "journal",
+        "science",
+        "mathematics",
+        "physics"
+      ],
+      "credits": [
+        {
+          "name": "stellar-springer-nature",
+          "authors": [
+            "Sharif Haason"
+          ],
+          "url": "https://github.com/sharifhsn/stellar-springer-nature",
+          "license": "MIT-0"
+        }
+      ],
+      "order": 30,
+      "path": "templates/springer-nature",
+      "preview": null,
+      "sha256": "07907f82eb405128c6f79ba49f258ef8c823bc03c6dd89f22528c8d9a086282f",
+      "size": 15654
+    },
+    {
+      "id": "mdpi",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "MDPI",
+        "es": "MDPI"
+      },
+      "description": {
+        "en": "An article in the style of MDPI journals, with the citation in the margin.",
+        "es": "Un artículo al estilo de las revistas MDPI, con la cita en el margen."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "article",
+        "journal",
+        "multidisciplinary",
+        "open-access"
+      ],
+      "credits": [
+        {
+          "name": "splendid-mdpi",
+          "authors": [
+            "James R. Swift"
+          ],
+          "url": "https://github.com/JamesxX/splendid-mdpi",
+          "license": "Unlicense"
+        }
+      ],
+      "order": 40,
+      "path": "templates/mdpi",
+      "preview": null,
+      "sha256": "52f9394c43352bcc03544c3b2ab50e10540a325b7fdda145797e79edd6bf4f89",
+      "size": 18969
+    },
+    {
+      "id": "resume",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "Résumé",
+        "es": "Currículum"
+      },
+      "description": {
+        "en": "A plain one-column résumé that applicant tracking systems read well: your name and contact from the cover, each section as a ruled heading.",
+        "es": "Un currículum sobrio a una columna que los sistemas de selección leen bien: tu nombre y contacto desde la portada, cada sección con un título subrayado."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "resume",
+        "career",
+        "ats"
+      ],
+      "credits": [
+        {
+          "name": "basic-resume",
+          "authors": [
+            "Stephen Xu"
+          ],
+          "url": "https://github.com/stuxf/basic-typst-resume-template",
+          "license": "Unlicense"
+        },
+        {
+          "name": "scienceicons",
+          "authors": [
+            "rowanc1"
+          ],
+          "url": "https://github.com/continuous-foundation/scienceicons",
+          "license": "MIT"
+        }
+      ],
+      "order": 50,
+      "path": "templates/resume",
+      "preview": null,
+      "sha256": "f26fa181d5e950c2bbc85e2a913055bf743ae3195b185e54c639e435525ac8cf",
+      "size": 49783
+    }
+  ]
+}
