@@ -10,5 +10,4 @@ campus: Santiago
 degree: Ingeniero Civil Informático
 advisor: Dr. Claudio Torres López
 co-advisor: Dra. Natalia Rivas Peña
-english-keywords: [semantic search, transformers, academic records]
 ---

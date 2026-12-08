@@ -69,11 +69,12 @@
   lang: "es",
   fields: (:),
   roles: (:),
+  options: (:),
   body,
 ) = {
   let say = words.at(lang, default: words.es)
   let names = authors.map(author => author.name)
-  let kind = fields.at("report-kind")
+  let kind = options.at("report-kind")
   set document(title: title, author: names)
   set text(font: "TeX Gyre Termes", size: 12pt, lang: lang)
   set par(justify: true, leading: 0.65em, spacing: 10pt + 0.65em, first-line-indent: (amount: 1cm, all: false))
@@ -91,7 +92,7 @@
 
   // The cover.
   page(footer: none, margin: (x: 2.5cm, top: 0cm, bottom: 2.5cm), {
-    place(top + center, dy: 0cm, image("header.png", width: 100% + 5cm))
+    place(top + center, dy: 0cm, image(if fields.header != none { fields.header } else { "header.png" }, width: 100% + 5cm))
     let side = if kind == kinds.thesis { left } else { right }
     let line(body, size: 12pt, below: 0.2cm) = {
       if body != none and body != "" {

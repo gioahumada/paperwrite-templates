@@ -9,4 +9,5 @@ date: 2026-12-08
 school: School of Engineering
 department: Department of Mechanical and Metallurgical Engineering
 group: Group 7
+logo: ""
 ---

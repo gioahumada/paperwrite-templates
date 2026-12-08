@@ -3,7 +3,7 @@ format = 1
 [package]
 id = "pucv-report"
 kind = "template"
-version = "1.0.0"
+version = "1.1.0"
 license = "MIT"
 authors = ["Giovanni Ahumada"]
 order = 66
@@ -31,15 +31,22 @@ roles = ["dedication", "other-abstract", "glossary", "appendix"]
 required = ["title", "authors"]
 recommended = ["abstract"]
 
-[[template.fields]]
+[[template.options]]
 key = "report-kind"
 name = "Tipo de informe"
-kind = "choice"
 options = ["Informe de asignatura", "Informe de avance de TFT", "Informe final de proyecto de título", "Tesis de posgrado"]
+default = "Informe final de proyecto de título"
+
+[[template.fields]]
+key = "header"
+name = "Encabezado de portada"
+kind = "image"
+hint = "Por defecto, el de la escuela"
 
 [[template.fields]]
 key = "course"
 name = "Asignatura"
+hint = "Solo para el informe de asignatura"
 
 [[template.fields]]
 key = "advisor"
@@ -56,6 +63,28 @@ name = "Carrera o programa"
 [[template.fields]]
 key = "degree"
 name = "Título profesional"
+hint = "Solo para el informe final de proyecto de título"
+
+[[template.sheets]]
+role = "dedication"
+title = { en = "Dedication", es = "Dedicatoria" }
+text = "dedication.md"
+
+[[template.sheets]]
+role = "other-abstract"
+title = { en = "Resumen", es = "Abstract" }
+text = "resumen.md"
+
+[[template.sheets]]
+role = "glossary"
+title = { en = "Glossary", es = "Glosario" }
+text = "glossary.md"
+
+[[template.sheets]]
+role = "appendix"
+title = { en = "Appendix", es = "Anexo" }
+text = "appendix.md"
+repeatable = true
 
 [[template.starter]]
 sheet = "cover"

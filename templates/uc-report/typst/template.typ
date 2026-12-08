@@ -46,7 +46,7 @@
     columns: (auto, 1fr),
     column-gutter: 0.5cm,
     align: horizon,
-    image("logo.svg", height: if size < 9pt { 1cm } else { 2cm }),
+    image(if fields.logo != none { fields.logo } else { "logo.svg" }, height: if size < 9pt { 1cm } else { 2cm }),
     text(size: size, fill: fill, lines.map(upper).join(linebreak())),
   )
 }

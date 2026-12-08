@@ -248,7 +248,7 @@
     {
       "id": "uc-report",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "UC Report",
         "es": "Informe UC"
@@ -279,8 +279,8 @@
       "order": 60,
       "path": "templates/uc-report",
       "preview": "templates/uc-report/preview.svg",
-      "sha256": "6f43c3c167fd3352b7c05d1ec476269210166ba9309d9c482265633cf433ccea",
-      "size": 658823
+      "sha256": "96e3b2546d475337c683b2ee080e3221cd431efdcc1985f8979fb3b492dd4ed4",
+      "size": 658993
     },
     {
       "id": "uc-internship-1",
@@ -323,7 +323,7 @@
     {
       "id": "uc-internship-2",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "UC Internship II",
         "es": "Práctica II UC"
@@ -355,13 +355,13 @@
       "order": 62,
       "path": "templates/uc-internship-2",
       "preview": "templates/uc-internship-2/preview.svg",
-      "sha256": "15b027024a7bdd6bfbe168b2fa25015b6a3c6c6ac527b05dffbc13b67431fa95",
-      "size": 623894
+      "sha256": "d3b0a44496abaf6ea875bb828c6eaa75d665ff5811154272fe15cae2b1d58172",
+      "size": 624148
     },
     {
       "id": "uc-degree-work",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "UC Degree Work",
         "es": "Trabajo de Título UC"
@@ -392,13 +392,13 @@
       "order": 63,
       "path": "templates/uc-degree-work",
       "preview": "templates/uc-degree-work/preview.svg",
-      "sha256": "5135bbd182c2ac34059d92d5d289a396e2ca36fa077fcef3be943f5f251f8577",
-      "size": 672542
+      "sha256": "506d0d9fffca05f8c22b2d90e13777cee739ee14c0c0350756ad9fd1cb572cdd",
+      "size": 673303
     },
     {
       "id": "puc-thesis",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "PUC Graduate Thesis",
         "es": "Tesis de Postgrado PUC"
@@ -429,13 +429,13 @@
       "order": 64,
       "path": "templates/puc-thesis",
       "preview": "templates/puc-thesis/preview.svg",
-      "sha256": "66cad664afa717392667656ef0c5118b6a8099aca790c86670a84a35b6082e3d",
-      "size": 740937
+      "sha256": "a601d918b06853d3aebc701e59245ec460ff455cb4824fc47387b1e198ebe105",
+      "size": 741826
     },
     {
       "id": "usm-thesis",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "USM Degree Thesis",
         "es": "Memoria USM"
@@ -467,13 +467,13 @@
       "order": 65,
       "path": "templates/usm-thesis",
       "preview": "templates/usm-thesis/preview.svg",
-      "sha256": "8db55f363ecedf002303e637f2f8b4ddf16c860b3594ca15f2207d9ada5628bf",
-      "size": 896180
+      "sha256": "09747a93a79912f24ea8edcbdf05d5f846b638b615c45b0acdb1bbc3eb1de2e9",
+      "size": 897058
     },
     {
       "id": "pucv-report",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "PUCV Computer Engineering Report",
         "es": "Informe Informática PUCV"
@@ -504,13 +504,13 @@
       "order": 66,
       "path": "templates/pucv-report",
       "preview": "templates/pucv-report/preview.svg",
-      "sha256": "184b231dfdf23f24fe5806e81dd5d55512d3baf1eed7f0418780dbeff912b497",
-      "size": 391939
+      "sha256": "32f687d0bd144b93f0d0f45859a11e46236b9fba1b907863c6d53a45b2720ca8",
+      "size": 392770
     },
     {
       "id": "uc-ipre",
       "kind": "template",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "UC IPre Report",
         "es": "Informe IPre UC"
@@ -543,8 +543,8 @@
       "order": 67,
       "path": "templates/uc-ipre",
       "preview": "templates/uc-ipre/preview.svg",
-      "sha256": "1098cd60cc2a547f6454428a041edf4d8e612d60a63aae89bd707838290b1128",
-      "size": 564153
+      "sha256": "66537f9fd43420b31108e834db3d62b2bea1854d9315026d441ce23b8762a831",
+      "size": 565276
     }
   ]
 }

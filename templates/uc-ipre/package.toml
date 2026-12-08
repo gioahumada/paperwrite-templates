@@ -3,7 +3,7 @@ format = 1
 [package]
 id = "uc-ipre"
 kind = "template"
-version = "1.0.0"
+version = "1.1.0"
 license = "MIT"
 authors = ["Giovanni Ahumada"]
 order = 67
@@ -28,7 +28,7 @@ license = "MIT"
 entry = "typst/template.typ"
 citations = "apa"
 lists = false
-roles = ["acknowledgments"]
+roles = ["acknowledgments", "form"]
 
 [template.details]
 required = ["title", "authors"]
@@ -36,50 +36,73 @@ recommended = ["affiliations", "abstract", "keywords"]
 
 [[template.fields]]
 key = "advisor"
+sheet = "form"
 name = "Mentor responsable"
+required = true
 
 [[template.fields]]
 key = "advisor-email"
+sheet = "form"
 name = "Mail del mentor"
 
 [[template.fields]]
 key = "course"
+sheet = "form"
 name = "Sigla del curso"
+hint = "Ej.: IPP1000"
 
 [[template.fields]]
 key = "section"
+sheet = "form"
 name = "Sección"
 
 [[template.fields]]
 key = "year"
+sheet = "form"
 name = "Año de inscripción"
 
 [[template.fields]]
 key = "semester"
+sheet = "form"
 name = "Semestre de inscripción"
 kind = "choice"
 options = ["Primero", "Segundo", "Verano"]
 
 [[template.fields]]
 key = "project-title"
+sheet = "form"
 name = "Título del proyecto (si difiere)"
 
 [[template.fields]]
 key = "start-date"
+sheet = "form"
 name = "Inicio de la investigación"
 kind = "date"
 
 [[template.fields]]
 key = "other-students"
+sheet = "form"
 name = "¿Participó más de un alumno IPre?"
 kind = "choice"
 options = ["No", "Sí"]
 
 [[template.fields]]
 key = "publication"
+sheet = "form"
 name = "¿Autorizan publicar en la Revista I3?"
 kind = "choice"
 options = ["Sí", "No"]
+
+[[template.sheets]]
+role = "form"
+title = { en = "Authorization Form", es = "Ficha de autorización" }
+text = "form-note.md"
+required = true
+
+[[template.sheets]]
+role = "acknowledgments"
+title = { en = "Acknowledgments", es = "Agradecimientos" }
+text = "acknowledgments.md"
 
 [[template.starter]]
 sheet = "cover"
@@ -113,3 +136,8 @@ text = "acknowledgments.md"
 [[template.starter]]
 sheet = "references"
 text = "references.md"
+
+[[template.starter]]
+title = { en = "Authorization Form", es = "Ficha de autorización" }
+role = "form"
+text = "form.md"

@@ -3,7 +3,7 @@ format = 1
 [package]
 id = "uc-report"
 kind = "template"
-version = "1.0.0"
+version = "1.1.0"
 license = "MIT"
 authors = ["Giovanni Ahumada"]
 order = 60
@@ -44,6 +44,12 @@ name = "Departamento"
 [[template.fields]]
 key = "group"
 name = "Grupo"
+
+[[template.fields]]
+key = "logo"
+name = "Logo"
+kind = "image"
+hint = "Por defecto, el escudo de la UC"
 
 [[template.starter]]
 sheet = "cover"

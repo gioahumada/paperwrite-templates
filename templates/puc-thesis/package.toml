@@ -3,7 +3,7 @@ format = 1
 [package]
 id = "puc-thesis"
 kind = "template"
-version = "1.0.0"
+version = "1.1.0"
 license = "MIT"
 authors = ["Giovanni Ahumada"]
 order = 64
@@ -41,6 +41,7 @@ name = "Facultad"
 [[template.fields]]
 key = "degree"
 name = "Grado al que opta"
+hint = "Ej.: Magíster en Estadística"
 
 [[template.fields]]
 key = "advisor"
@@ -50,6 +51,32 @@ name = "Profesor supervisor"
 key = "committee"
 name = "Comisión"
 kind = "list"
+
+[[template.sheets]]
+role = "dedication"
+title = { en = "Dedication", es = "Dedicatoria" }
+text = "dedication.md"
+
+[[template.sheets]]
+role = "acknowledgments"
+title = { en = "Acknowledgments", es = "Agradecimientos" }
+text = "acknowledgments.md"
+
+[[template.sheets]]
+role = "other-abstract"
+title = { en = "Resumen", es = "Abstract" }
+text = "resumen.md"
+
+[[template.sheets]]
+role = "glossary"
+title = { en = "Glossary", es = "Glosario" }
+text = "glossary.md"
+
+[[template.sheets]]
+role = "appendix"
+title = { en = "Appendix", es = "Anexo" }
+text = "appendix.md"
+repeatable = true
 
 [[template.starter]]
 sheet = "cover"
