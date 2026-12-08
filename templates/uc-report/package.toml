@@ -1,0 +1,87 @@
+format = 1
+
+[package]
+id = "uc-report"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 60
+tags = ["education", "engineering", "report"]
+homepage = "https://github.com/open-source-uc/latex-templates"
+
+[package.name]
+en = "UC Report"
+es = "Informe UC"
+
+[package.description]
+en = "A course or lab report of the Escuela de Ingeniería UC: the crest, the title over a rule, the group and its members, then blue numbered headings in Times."
+es = "Un informe de curso o laboratorio de la Escuela de Ingeniería UC: el escudo, el título sobre una línea, el grupo y sus integrantes, y títulos numerados en azul con Times."
+
+[[package.credits]]
+name = "Informes UC"
+authors = ["Open Source UC"]
+url = "https://github.com/open-source-uc/latex-templates/tree/master/templates/informes-uc"
+license = "MIT"
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = true
+
+[template.details]
+required = ["title"]
+recommended = ["authors"]
+
+[[template.fields]]
+key = "school"
+name = "Escuela o facultad"
+
+[[template.fields]]
+key = "department"
+name = "Departamento"
+
+[[template.fields]]
+key = "group"
+name = "Grupo"
+
+[[template.starter]]
+sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+sheet = "contents"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
+
+[[template.starter]]
+title = { en = "Methodology", es = "Metodología" }
+text = "methodology.md"
+
+[[template.starter]]
+title = { en = "Experimental Setup", es = "Montaje experimental" }
+level = 2
+text = "setup.md"
+
+[[template.starter]]
+title = { en = "Procedure", es = "Procedimiento" }
+level = 2
+text = "procedure.md"
+
+[[template.starter]]
+title = { en = "Results", es = "Resultados" }
+text = "results.md"
+
+[[template.starter]]
+title = { en = "Discussion", es = "Discusión" }
+text = "discussion.md"
+
+[[template.starter]]
+title = { en = "Conclusions", es = "Conclusiones" }
+text = "conclusions.md"
+
+[[template.starter]]
+sheet = "references"
+text = "references.md"

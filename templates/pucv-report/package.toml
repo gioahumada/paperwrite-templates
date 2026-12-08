@@ -1,0 +1,148 @@
+format = 1
+
+[package]
+id = "pucv-report"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 66
+tags = ["education", "engineering", "computer-science", "report", "thesis"]
+
+[package.name]
+en = "PUCV Computer Engineering Report"
+es = "Informe Informática PUCV"
+
+[package.description]
+en = "The 2024 report format of the Escuela de Ingeniería Informática PUCV: the school's banner and a blue cover for a course report, a degree project (progress or final), or a graduate thesis; then numbered chapters in Times with Roman-numbered front matter."
+es = "El formato 2024 de informes de la Escuela de Ingeniería Informática PUCV: el encabezado de la escuela y una portada azul para informe de asignatura, proyecto de título (avance o final) o tesis de posgrado; luego capítulos numerados en Times con las páginas iniciales en números romanos."
+
+[[package.credits]]
+name = "Formato de informes 2024"
+authors = ["Escuela de Ingeniería Informática, Pontificia Universidad Católica de Valparaíso"]
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = true
+roles = ["dedication", "other-abstract", "glossary", "appendix"]
+
+[template.details]
+required = ["title", "authors"]
+recommended = ["abstract"]
+
+[[template.fields]]
+key = "report-kind"
+name = "Tipo de informe"
+kind = "choice"
+options = ["Informe de asignatura", "Informe de avance de TFT", "Informe final de proyecto de título", "Tesis de posgrado"]
+
+[[template.fields]]
+key = "course"
+name = "Asignatura"
+
+[[template.fields]]
+key = "advisor"
+name = "Profesor guía o supervisor"
+
+[[template.fields]]
+key = "co-advisor"
+name = "Profesor correferente o co-supervisor"
+
+[[template.fields]]
+key = "program"
+name = "Carrera o programa"
+
+[[template.fields]]
+key = "degree"
+name = "Título profesional"
+
+[[template.starter]]
+sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+title = { en = "Dedication", es = "Dedicatoria" }
+role = "dedication"
+text = "dedication.md"
+
+[[template.starter]]
+sheet = "abstract"
+text = "abstract.md"
+
+[[template.starter]]
+title = { en = "Resumen", es = "Abstract" }
+role = "other-abstract"
+text = "resumen.md"
+
+[[template.starter]]
+sheet = "contents"
+
+[[template.starter]]
+sheet = "figures"
+
+[[template.starter]]
+sheet = "tables"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
+
+[[template.starter]]
+title = { en = "Goals", es = "Objetivos" }
+text = "goals.md"
+
+[[template.starter]]
+title = { en = "Main Goal", es = "Objetivo general" }
+level = 2
+text = "main-goal.md"
+
+[[template.starter]]
+title = { en = "Specific Goals", es = "Objetivos específicos" }
+level = 2
+text = "specific-goals.md"
+
+[[template.starter]]
+title = { en = "Background", es = "Marco teórico" }
+text = "background.md"
+
+[[template.starter]]
+title = { en = "Project Development", es = "Desarrollo del proyecto" }
+text = "project-development.md"
+
+[[template.starter]]
+title = { en = "Requirements", es = "Requisitos" }
+level = 2
+text = "requirements.md"
+
+[[template.starter]]
+title = { en = "Design", es = "Diseño" }
+level = 2
+text = "design.md"
+
+[[template.starter]]
+title = { en = "Implementation", es = "Implementación" }
+level = 2
+text = "implementation.md"
+
+[[template.starter]]
+title = { en = "Results", es = "Resultados" }
+text = "results.md"
+
+[[template.starter]]
+title = { en = "Conclusions", es = "Conclusiones" }
+text = "conclusions.md"
+
+[[template.starter]]
+sheet = "references"
+text = "references.md"
+
+[[template.starter]]
+title = { en = "Glossary", es = "Glosario" }
+role = "glossary"
+text = "glossary.md"
+
+[[template.starter]]
+title = { en = "User Guide", es = "Manual de usuario" }
+role = "appendix"
+text = "user-guide.md"

@@ -1,0 +1,2 @@
+- **Embedding**: vector que representa el significado de un texto.
+- **Ranking**: orden de los resultados según su relevancia.

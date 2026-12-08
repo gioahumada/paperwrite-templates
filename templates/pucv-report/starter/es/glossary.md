@@ -1,0 +1,2 @@
+- **TFT**: trabajo final de título.
+- **API**: interfaz de programación de aplicaciones.

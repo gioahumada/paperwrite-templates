@@ -1,0 +1,115 @@
+format = 1
+
+[package]
+id = "uc-ipre"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 67
+tags = ["education", "engineering", "science", "report"]
+homepage = "https://github.com/open-source-uc/latex-templates"
+
+[package.name]
+en = "UC IPre Report"
+es = "Informe IPre UC"
+
+[package.description]
+en = "The closing report of an undergraduate research project (IPre) of the Escuela de Ingeniería UC: written like a short paper, with lettered affiliations and the abstract between rules, and the information and authorization form for the mentor to sign."
+es = "El informe de cierre de una Investigación en Pregrado (IPre) de la Escuela de Ingeniería UC: como un artículo breve, con afiliaciones por letra y el resumen entre líneas, y la ficha de información y autorización que firma el mentor."
+
+[[package.credits]]
+name = "Plantilla iPres"
+authors = ["Open Source UC", "Dirección de Investigación e Innovación, Escuela de Ingeniería UC"]
+url = "https://github.com/open-source-uc/latex-templates/tree/master/templates/plantilla-iPres"
+license = "MIT"
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = false
+roles = ["acknowledgments"]
+
+[template.details]
+required = ["title", "authors"]
+recommended = ["affiliations", "abstract", "keywords"]
+
+[[template.fields]]
+key = "advisor"
+name = "Mentor responsable"
+
+[[template.fields]]
+key = "advisor-email"
+name = "Mail del mentor"
+
+[[template.fields]]
+key = "course"
+name = "Sigla del curso"
+
+[[template.fields]]
+key = "section"
+name = "Sección"
+
+[[template.fields]]
+key = "year"
+name = "Año de inscripción"
+
+[[template.fields]]
+key = "semester"
+name = "Semestre de inscripción"
+kind = "choice"
+options = ["Primero", "Segundo", "Verano"]
+
+[[template.fields]]
+key = "project-title"
+name = "Título del proyecto (si difiere)"
+
+[[template.fields]]
+key = "start-date"
+name = "Inicio de la investigación"
+kind = "date"
+
+[[template.fields]]
+key = "other-students"
+name = "¿Participó más de un alumno IPre?"
+kind = "choice"
+options = ["No", "Sí"]
+
+[[template.fields]]
+key = "publication"
+name = "¿Autorizan publicar en la Revista I3?"
+kind = "choice"
+options = ["Sí", "No"]
+
+[[template.starter]]
+sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+sheet = "abstract"
+text = "abstract.md"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
+
+[[template.starter]]
+title = { en = "Methodology", es = "Metodología" }
+text = "methodology.md"
+
+[[template.starter]]
+title = { en = "Results and Discussion", es = "Resultados y discusión" }
+text = "results-and-discussion.md"
+
+[[template.starter]]
+title = { en = "Conclusions", es = "Conclusiones" }
+text = "conclusions.md"
+
+[[template.starter]]
+title = { en = "Acknowledgments", es = "Agradecimientos" }
+role = "acknowledgments"
+text = "acknowledgments.md"
+
+[[template.starter]]
+sheet = "references"
+text = "references.md"

@@ -1,0 +1,149 @@
+format = 1
+
+[package]
+id = "uc-degree-work"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 63
+tags = ["education", "engineering", "thesis"]
+homepage = "https://github.com/open-source-uc/latex-templates"
+
+[package.name]
+en = "UC Degree Work"
+es = "Trabajo de Título UC"
+
+[package.description]
+en = "The Trabajo de Título of the Escuela de Ingeniería UC: two ruled covers with the advisor and the committee, dedication, acknowledgments, indexes, abstracts in Spanish and English, and chapters in Roman numerals."
+es = "El Trabajo de Título de la Escuela de Ingeniería UC: dos portadas con el profesor guía y la comisión, dedicatoria, agradecimientos, índices, resumen y abstract, y capítulos en números romanos."
+
+[[package.credits]]
+name = "Plantilla Trabajo de Título"
+authors = ["Open Source UC"]
+url = "https://github.com/open-source-uc/latex-templates/tree/master/templates/plantilla-trabajo-de-titulo"
+license = "MIT"
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = true
+roles = ["dedication", "acknowledgments", "other-abstract", "glossary", "appendix"]
+
+[template.details]
+required = ["title", "authors"]
+recommended = ["abstract"]
+
+[[template.fields]]
+key = "degree"
+name = "Título al que opta"
+
+[[template.fields]]
+key = "department"
+name = "Departamento"
+
+[[template.fields]]
+key = "advisor"
+name = "Profesor guía"
+
+[[template.fields]]
+key = "committee"
+name = "Comisión"
+kind = "list"
+
+[[template.starter]]
+sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+title = { en = "Dedication", es = "Dedicatoria" }
+role = "dedication"
+text = "dedication.md"
+
+[[template.starter]]
+title = { en = "Acknowledgments", es = "Agradecimientos" }
+role = "acknowledgments"
+text = "acknowledgments.md"
+
+[[template.starter]]
+sheet = "contents"
+
+[[template.starter]]
+sheet = "tables"
+
+[[template.starter]]
+sheet = "figures"
+
+[[template.starter]]
+sheet = "abstract"
+text = "abstract.md"
+
+[[template.starter]]
+title = { en = "Resumen", es = "Abstract" }
+role = "other-abstract"
+text = "resumen.md"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
+
+[[template.starter]]
+title = { en = "The Company", es = "Descripción de la empresa" }
+level = 2
+text = "the-company.md"
+
+[[template.starter]]
+title = { en = "The Student's Role", es = "Rol del estudiante" }
+level = 2
+text = "the-student-s-role.md"
+
+[[template.starter]]
+title = { en = "Project Goals", es = "Objetivos del proyecto" }
+level = 2
+text = "project-goals.md"
+
+[[template.starter]]
+title = { en = "Graduate Competencies", es = "Competencias de egreso" }
+level = 2
+text = "graduate-competencies.md"
+
+[[template.starter]]
+title = { en = "Work Done by the Student", es = "Trabajo realizado por el estudiante" }
+text = "work-done-by-the-student.md"
+
+[[template.starter]]
+title = { en = "Methodology", es = "Metodología de trabajo" }
+level = 2
+text = "methodology.md"
+
+[[template.starter]]
+title = { en = "Technical Development", es = "Desarrollo técnico del proyecto" }
+level = 2
+text = "technical-development.md"
+
+[[template.starter]]
+title = { en = "Results", es = "Resultados obtenidos" }
+level = 2
+text = "results.md"
+
+[[template.starter]]
+title = { en = "Competencies Shown", es = "Competencias demostradas" }
+text = "competencies-shown.md"
+
+[[template.starter]]
+title = { en = "Conclusions", es = "Conclusiones" }
+text = "conclusions.md"
+
+[[template.starter]]
+sheet = "references"
+text = "references.md"
+
+[[template.starter]]
+title = { en = "Glossary", es = "Glosario" }
+role = "glossary"
+text = "glossary.md"
+
+[[template.starter]]
+title = { en = "Finance Reporting Dashboard", es = "Panel de reportería de finanzas" }
+role = "appendix"
+text = "finance-reporting-dashboard.md"

@@ -1,0 +1,138 @@
+format = 1
+
+[package]
+id = "uc-internship-1"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 61
+tags = ["education", "engineering", "report", "internship"]
+homepage = "https://github.com/open-source-uc/latex-templates"
+
+[package.name]
+en = "UC Internship I"
+es = "Práctica I UC"
+
+[package.description]
+en = "The report of the first internship (Práctica I) of the Escuela de Ingeniería UC: the crest, the report's name, and a ruled form with the student, company, and date; then the company and its workers, section by section."
+es = "El informe de la Práctica I de la Escuela de Ingeniería UC: el escudo, el nombre del informe y un formulario con alumno, empresa y fecha; luego la empresa y sus trabajadores, sección por sección."
+
+[[package.credits]]
+name = "Plantilla Práctica 1"
+authors = ["Open Source UC"]
+url = "https://github.com/open-source-uc/latex-templates/tree/master/templates/plantilla-practica-1"
+license = "MIT"
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = true
+roles = []
+
+[template.details]
+required = ["authors"]
+recommended = []
+
+[[template.fields]]
+key = "company"
+name = "Empresa"
+
+[[template.starter]]
+sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+sheet = "contents"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
+
+[[template.starter]]
+title = { en = "The Company and Its Structure", es = "Descripción general y estructura de la empresa" }
+text = "the-company-and-its-structure.md"
+
+[[template.starter]]
+title = { en = "Overview, Ownership, and Location", es = "Descripción general, propiedad y ubicación" }
+level = 2
+text = "overview-ownership-and-location.md"
+
+[[template.starter]]
+title = { en = "Size, Business, and Products", es = "Tamaño, actividad y productos" }
+level = 2
+text = "size-business-and-products.md"
+
+[[template.starter]]
+title = { en = "Organization Chart and Work Area", es = "Organigrama y descripción del área de trabajo" }
+level = 2
+text = "organization-chart-and-work-area.md"
+
+[[template.starter]]
+title = { en = "Workers", es = "Trabajadores" }
+text = "workers.md"
+
+[[template.starter]]
+title = { en = "Who the Workers Are", es = "Descripción de los trabajadores" }
+level = 2
+text = "who-the-workers-are.md"
+
+[[template.starter]]
+title = { en = "Relationship with the Workers", es = "Relación con los trabajadores" }
+level = 2
+text = "relationship-with-the-workers.md"
+
+[[template.starter]]
+title = { en = "Activities During the Internship", es = "Actividades desarrolladas en la práctica" }
+text = "activities-during-the-internship.md"
+
+[[template.starter]]
+title = { en = "Work Done", es = "Descripción del trabajo realizado" }
+level = 2
+text = "work-done.md"
+
+[[template.starter]]
+title = { en = "Adapting, and an Opinion", es = "Proceso de adaptación y opinión" }
+level = 2
+text = "adapting-and-an-opinion.md"
+
+[[template.starter]]
+title = { en = "Managers and Workers", es = "Relación entre jefes y trabajadores" }
+text = "managers-and-workers.md"
+
+[[template.starter]]
+title = { en = "Working Conditions and Benefits", es = "Condiciones laborales y garantías sociales" }
+text = "working-conditions-and-benefits.md"
+
+[[template.starter]]
+title = { en = "Unions", es = "Organización sindical" }
+level = 2
+text = "unions.md"
+
+[[template.starter]]
+title = { en = "Pay, Incentives, and Training", es = "Remuneraciones, incentivos y capacitación" }
+level = 2
+text = "pay-incentives-and-training.md"
+
+[[template.starter]]
+title = { en = "Compared with the Country", es = "Comparación con la situación nacional" }
+level = 2
+text = "compared-with-the-country.md"
+
+[[template.starter]]
+title = { en = "Conclusions: Analysis and Suggestions", es = "Conclusiones: análisis y sugerencias" }
+text = "conclusions-analysis-and-suggestions.md"
+
+[[template.starter]]
+title = { en = "Main Lessons", es = "Principales aprendizajes" }
+level = 2
+text = "main-lessons.md"
+
+[[template.starter]]
+title = { en = "Suggestions", es = "Sugerencias de mejora" }
+level = 2
+text = "suggestions.md"
+
+[[template.starter]]
+sheet = "references"
+text = "references.md"

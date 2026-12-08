@@ -1,0 +1,2 @@
+- **ETL**: extracción, transformación y carga de datos.
+- **KPI**: indicador clave de desempeño.

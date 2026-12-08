@@ -1,0 +1,2 @@
+- **ETL**: extract, transform, and load.
+- **KPI**: key performance indicator.

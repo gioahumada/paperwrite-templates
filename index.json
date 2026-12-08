@@ -244,6 +244,307 @@
       "preview": "templates/resume/preview.svg",
       "sha256": "5f1c3d109ccab5f2ee50f13eeed70818c526c53e73ee3a9ff564909e04890e95",
       "size": 435223
+    },
+    {
+      "id": "uc-report",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "UC Report",
+        "es": "Informe UC"
+      },
+      "description": {
+        "en": "A course or lab report of the Escuela de Ingeniería UC: the crest, the title over a rule, the group and its members, then blue numbered headings in Times.",
+        "es": "Un informe de curso o laboratorio de la Escuela de Ingeniería UC: el escudo, el título sobre una línea, el grupo y sus integrantes, y títulos numerados en azul con Times."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "education",
+        "engineering",
+        "report"
+      ],
+      "credits": [
+        {
+          "name": "Informes UC",
+          "authors": [
+            "Open Source UC"
+          ],
+          "url": "https://github.com/open-source-uc/latex-templates/tree/master/templates/informes-uc",
+          "license": "MIT"
+        }
+      ],
+      "order": 60,
+      "path": "templates/uc-report",
+      "preview": "templates/uc-report/preview.svg",
+      "sha256": "6f43c3c167fd3352b7c05d1ec476269210166ba9309d9c482265633cf433ccea",
+      "size": 658823
+    },
+    {
+      "id": "uc-internship-1",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "UC Internship I",
+        "es": "Práctica I UC"
+      },
+      "description": {
+        "en": "The report of the first internship (Práctica I) of the Escuela de Ingeniería UC: the crest, the report's name, and a ruled form with the student, company, and date; then the company and its workers, section by section.",
+        "es": "El informe de la Práctica I de la Escuela de Ingeniería UC: el escudo, el nombre del informe y un formulario con alumno, empresa y fecha; luego la empresa y sus trabajadores, sección por sección."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "education",
+        "engineering",
+        "report",
+        "internship"
+      ],
+      "credits": [
+        {
+          "name": "Plantilla Práctica 1",
+          "authors": [
+            "Open Source UC"
+          ],
+          "url": "https://github.com/open-source-uc/latex-templates/tree/master/templates/plantilla-practica-1",
+          "license": "MIT"
+        }
+      ],
+      "order": 61,
+      "path": "templates/uc-internship-1",
+      "preview": "templates/uc-internship-1/preview.svg",
+      "sha256": "5a796110f820628a7dc16ee84767620e77aacacbcb9266cc9ffc9e82f531a205",
+      "size": 621330
+    },
+    {
+      "id": "uc-internship-2",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "UC Internship II",
+        "es": "Práctica II UC"
+      },
+      "description": {
+        "en": "The report of the second internship (Práctica II) of the Escuela de Ingeniería UC: the cover form with the student's minor, an executive summary in English, a technical report of the project, and a personal assessment in the appendices.",
+        "es": "El informe de la Práctica II de la Escuela de Ingeniería UC: el formulario de portada con el diploma, un resumen ejecutivo en inglés, el reporte técnico del proyecto y una evaluación personal en los anexos."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "education",
+        "engineering",
+        "report",
+        "internship"
+      ],
+      "credits": [
+        {
+          "name": "Plantilla Práctica 2",
+          "authors": [
+            "Open Source UC"
+          ],
+          "url": "https://github.com/open-source-uc/latex-templates/tree/master/templates/plantilla-practica-2",
+          "license": "MIT"
+        }
+      ],
+      "order": 62,
+      "path": "templates/uc-internship-2",
+      "preview": "templates/uc-internship-2/preview.svg",
+      "sha256": "15b027024a7bdd6bfbe168b2fa25015b6a3c6c6ac527b05dffbc13b67431fa95",
+      "size": 623894
+    },
+    {
+      "id": "uc-degree-work",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "UC Degree Work",
+        "es": "Trabajo de Título UC"
+      },
+      "description": {
+        "en": "The Trabajo de Título of the Escuela de Ingeniería UC: two ruled covers with the advisor and the committee, dedication, acknowledgments, indexes, abstracts in Spanish and English, and chapters in Roman numerals.",
+        "es": "El Trabajo de Título de la Escuela de Ingeniería UC: dos portadas con el profesor guía y la comisión, dedicatoria, agradecimientos, índices, resumen y abstract, y capítulos en números romanos."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "education",
+        "engineering",
+        "thesis"
+      ],
+      "credits": [
+        {
+          "name": "Plantilla Trabajo de Título",
+          "authors": [
+            "Open Source UC"
+          ],
+          "url": "https://github.com/open-source-uc/latex-templates/tree/master/templates/plantilla-trabajo-de-titulo",
+          "license": "MIT"
+        }
+      ],
+      "order": 63,
+      "path": "templates/uc-degree-work",
+      "preview": "templates/uc-degree-work/preview.svg",
+      "sha256": "5135bbd182c2ac34059d92d5d289a396e2ca36fa077fcef3be943f5f251f8577",
+      "size": 672542
+    },
+    {
+      "id": "puc-thesis",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "PUC Graduate Thesis",
+        "es": "Tesis de Postgrado PUC"
+      },
+      "description": {
+        "en": "A master's or doctoral thesis of the Pontificia Universidad Católica de Chile: ruled covers with the supervisor, the committee, and the copyright line in Roman numerals, then chapters in capitals at one and a half spacing.",
+        "es": "Una tesis de magíster o doctorado de la Pontificia Universidad Católica de Chile: portadas con el profesor supervisor, la comisión y el copyright en números romanos, y capítulos en mayúsculas a espacio y medio."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "education",
+        "thesis",
+        "mathematics"
+      ],
+      "credits": [
+        {
+          "name": "template-tesis-puc",
+          "authors": [
+            "Mauricio Vargas Sepúlveda"
+          ],
+          "url": "https://github.com/pachadotdev/template-tesis-puc",
+          "license": "CC0-1.0"
+        }
+      ],
+      "order": 64,
+      "path": "templates/puc-thesis",
+      "preview": "templates/puc-thesis/preview.svg",
+      "sha256": "66cad664afa717392667656ef0c5118b6a8099aca790c86670a84a35b6082e3d",
+      "size": 740937
+    },
+    {
+      "id": "usm-thesis",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "USM Degree Thesis",
+        "es": "Memoria USM"
+      },
+      "description": {
+        "en": "A memoria de titulación of the Universidad Técnica Federico Santa María: a centered cover with the department, campus, crest, degree, and advisors; abstracts in Spanish and English; and chapters in Computer Modern.",
+        "es": "Una memoria de titulación de la Universidad Técnica Federico Santa María: portada centrada con departamento, sede, escudo, título y profesores; resumen y abstract; y capítulos en Computer Modern."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "education",
+        "engineering",
+        "computer-science",
+        "thesis"
+      ],
+      "credits": [
+        {
+          "name": "utfsm_memoria",
+          "authors": [
+            "Christopher Arenas"
+          ],
+          "url": "https://github.com/cristopherarenas/utfsm_memoria",
+          "license": "MIT"
+        }
+      ],
+      "order": 65,
+      "path": "templates/usm-thesis",
+      "preview": "templates/usm-thesis/preview.svg",
+      "sha256": "8db55f363ecedf002303e637f2f8b4ddf16c860b3594ca15f2207d9ada5628bf",
+      "size": 896180
+    },
+    {
+      "id": "pucv-report",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "PUCV Computer Engineering Report",
+        "es": "Informe Informática PUCV"
+      },
+      "description": {
+        "en": "The 2024 report format of the Escuela de Ingeniería Informática PUCV: the school's banner and a blue cover for a course report, a degree project (progress or final), or a graduate thesis; then numbered chapters in Times with Roman-numbered front matter.",
+        "es": "El formato 2024 de informes de la Escuela de Ingeniería Informática PUCV: el encabezado de la escuela y una portada azul para informe de asignatura, proyecto de título (avance o final) o tesis de posgrado; luego capítulos numerados en Times con las páginas iniciales en números romanos."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "education",
+        "engineering",
+        "computer-science",
+        "report",
+        "thesis"
+      ],
+      "credits": [
+        {
+          "name": "Formato de informes 2024",
+          "authors": [
+            "Escuela de Ingeniería Informática, Pontificia Universidad Católica de Valparaíso"
+          ]
+        }
+      ],
+      "order": 66,
+      "path": "templates/pucv-report",
+      "preview": "templates/pucv-report/preview.svg",
+      "sha256": "184b231dfdf23f24fe5806e81dd5d55512d3baf1eed7f0418780dbeff912b497",
+      "size": 391939
+    },
+    {
+      "id": "uc-ipre",
+      "kind": "template",
+      "version": "1.0.0",
+      "name": {
+        "en": "UC IPre Report",
+        "es": "Informe IPre UC"
+      },
+      "description": {
+        "en": "The closing report of an undergraduate research project (IPre) of the Escuela de Ingeniería UC: written like a short paper, with lettered affiliations and the abstract between rules, and the information and authorization form for the mentor to sign.",
+        "es": "El informe de cierre de una Investigación en Pregrado (IPre) de la Escuela de Ingeniería UC: como un artículo breve, con afiliaciones por letra y el resumen entre líneas, y la ficha de información y autorización que firma el mentor."
+      },
+      "authors": [
+        "Giovanni Ahumada"
+      ],
+      "license": "MIT",
+      "tags": [
+        "education",
+        "engineering",
+        "science",
+        "report"
+      ],
+      "credits": [
+        {
+          "name": "Plantilla iPres",
+          "authors": [
+            "Open Source UC",
+            "Dirección de Investigación e Innovación, Escuela de Ingeniería UC"
+          ],
+          "url": "https://github.com/open-source-uc/latex-templates/tree/master/templates/plantilla-iPres",
+          "license": "MIT"
+        }
+      ],
+      "order": 67,
+      "path": "templates/uc-ipre",
+      "preview": "templates/uc-ipre/preview.svg",
+      "sha256": "1098cd60cc2a547f6454428a041edf4d8e612d60a63aae89bd707838290b1128",
+      "size": 564153
     }
   ]
 }

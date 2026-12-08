@@ -1,0 +1,134 @@
+format = 1
+
+[package]
+id = "uc-internship-2"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 62
+tags = ["education", "engineering", "report", "internship"]
+homepage = "https://github.com/open-source-uc/latex-templates"
+
+[package.name]
+en = "UC Internship II"
+es = "Práctica II UC"
+
+[package.description]
+en = "The report of the second internship (Práctica II) of the Escuela de Ingeniería UC: the cover form with the student's minor, an executive summary in English, a technical report of the project, and a personal assessment in the appendices."
+es = "El informe de la Práctica II de la Escuela de Ingeniería UC: el formulario de portada con el diploma, un resumen ejecutivo en inglés, el reporte técnico del proyecto y una evaluación personal en los anexos."
+
+[[package.credits]]
+name = "Plantilla Práctica 2"
+authors = ["Open Source UC"]
+url = "https://github.com/open-source-uc/latex-templates/tree/master/templates/plantilla-practica-2"
+license = "MIT"
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = true
+roles = ["appendix"]
+
+[template.details]
+required = ["authors"]
+recommended = []
+
+[[template.fields]]
+key = "company"
+name = "Empresa"
+
+[[template.fields]]
+key = "minor"
+name = "Diploma"
+
+[[template.starter]]
+sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+sheet = "abstract"
+text = "abstract.md"
+
+[[template.starter]]
+sheet = "contents"
+
+[[template.starter]]
+title = { en = "Technical Report", es = "Reporte técnico" }
+text = "technical-report.md"
+
+[[template.starter]]
+title = { en = "Context", es = "Identificación y contextualización" }
+level = 2
+text = "context.md"
+
+[[template.starter]]
+title = { en = "The Workplace", es = "Contextualización del lugar de práctica" }
+level = 3
+text = "the-workplace.md"
+
+[[template.starter]]
+title = { en = "The Project and Activities", es = "Descripción del proyecto y actividades realizadas" }
+level = 3
+text = "the-project-and-activities.md"
+
+[[template.starter]]
+title = { en = "The Company's Goal", es = "Objetivo e interés de la empresa" }
+level = 3
+text = "the-company-s-goal.md"
+
+[[template.starter]]
+title = { en = "Background and Causes of the Problem", es = "Antecedentes y causas del problema" }
+level = 3
+text = "background-and-causes-of-the-problem.md"
+
+[[template.starter]]
+title = { en = "Approach and Rationale", es = "Generación y justificación" }
+level = 2
+text = "approach-and-rationale.md"
+
+[[template.starter]]
+title = { en = "Methodology and Tools", es = "Metodología y herramientas propuestas" }
+level = 3
+text = "methodology-and-tools.md"
+
+[[template.starter]]
+title = { en = "Why These Choices", es = "Justificación de decisiones" }
+level = 3
+text = "why-these-choices.md"
+
+[[template.starter]]
+title = { en = "Evaluation and Conclusions", es = "Evaluación y conclusiones" }
+level = 2
+text = "evaluation-and-conclusions.md"
+
+[[template.starter]]
+title = { en = "Results and Analysis", es = "Resultados y análisis" }
+level = 3
+text = "results-and-analysis.md"
+
+[[template.starter]]
+title = { en = "Goals Met and Impact", es = "Cumplimiento de objetivos e impacto" }
+level = 3
+text = "goals-met-and-impact.md"
+
+[[template.starter]]
+sheet = "references"
+text = "references.md"
+
+[[template.starter]]
+title = { en = "Personal Assessment", es = "Evaluación personal" }
+role = "appendix"
+text = "personal-assessment.md"
+
+[[template.starter]]
+title = { en = "Professional Growth", es = "Aporte al desarrollo profesional" }
+level = 2
+role = "appendix"
+text = "professional-growth.md"
+
+[[template.starter]]
+title = { en = "What the School Taught", es = "Formación otorgada por la Escuela" }
+level = 2
+role = "appendix"
+text = "what-the-school-taught.md"

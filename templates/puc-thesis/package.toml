@@ -1,0 +1,118 @@
+format = 1
+
+[package]
+id = "puc-thesis"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 64
+tags = ["education", "thesis", "mathematics"]
+homepage = "https://github.com/pachadotdev/template-tesis-puc"
+
+[package.name]
+en = "PUC Graduate Thesis"
+es = "Tesis de Postgrado PUC"
+
+[package.description]
+en = "A master's or doctoral thesis of the Pontificia Universidad Católica de Chile: ruled covers with the supervisor, the committee, and the copyright line in Roman numerals, then chapters in capitals at one and a half spacing."
+es = "Una tesis de magíster o doctorado de la Pontificia Universidad Católica de Chile: portadas con el profesor supervisor, la comisión y el copyright en números romanos, y capítulos en mayúsculas a espacio y medio."
+
+[[package.credits]]
+name = "template-tesis-puc"
+authors = ["Mauricio Vargas Sepúlveda"]
+url = "https://github.com/pachadotdev/template-tesis-puc"
+license = "CC0-1.0"
+
+[template]
+entry = "typst/template.typ"
+citations = "apa"
+lists = true
+roles = ["dedication", "acknowledgments", "other-abstract", "glossary", "appendix"]
+
+[template.details]
+required = ["title", "authors"]
+recommended = ["abstract"]
+
+[[template.fields]]
+key = "school"
+name = "Facultad"
+
+[[template.fields]]
+key = "degree"
+name = "Grado al que opta"
+
+[[template.fields]]
+key = "advisor"
+name = "Profesor supervisor"
+
+[[template.fields]]
+key = "committee"
+name = "Comisión"
+kind = "list"
+
+[[template.starter]]
+sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+title = { en = "Dedication", es = "Dedicatoria" }
+role = "dedication"
+text = "dedication.md"
+
+[[template.starter]]
+title = { en = "Acknowledgments", es = "Agradecimientos" }
+role = "acknowledgments"
+text = "acknowledgments.md"
+
+[[template.starter]]
+sheet = "contents"
+
+[[template.starter]]
+sheet = "figures"
+
+[[template.starter]]
+sheet = "tables"
+
+[[template.starter]]
+sheet = "abstract"
+text = "abstract.md"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
+
+[[template.starter]]
+title = { en = "Background", es = "Marco teórico" }
+text = "background.md"
+
+[[template.starter]]
+title = { en = "Complex Survey Designs", es = "Encuestas con diseño complejo" }
+level = 2
+text = "complex-survey-designs.md"
+
+[[template.starter]]
+title = { en = "Robust Estimators", es = "Estimadores robustos" }
+level = 2
+text = "robust-estimators.md"
+
+[[template.starter]]
+title = { en = "Methodology", es = "Metodología" }
+text = "methodology.md"
+
+[[template.starter]]
+title = { en = "Results", es = "Resultados" }
+text = "results.md"
+
+[[template.starter]]
+title = { en = "Conclusions", es = "Conclusiones" }
+text = "conclusions.md"
+
+[[template.starter]]
+sheet = "references"
+text = "references.md"
+
+[[template.starter]]
+title = { en = "Proofs", es = "Demostraciones" }
+role = "appendix"
+text = "proofs.md"

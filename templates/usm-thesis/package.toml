@@ -1,0 +1,150 @@
+format = 1
+
+[package]
+id = "usm-thesis"
+kind = "template"
+version = "1.0.0"
+license = "MIT"
+authors = ["Giovanni Ahumada"]
+order = 65
+tags = ["education", "engineering", "computer-science", "thesis"]
+homepage = "https://github.com/cristopherarenas/utfsm_memoria"
+
+[package.name]
+en = "USM Degree Thesis"
+es = "Memoria USM"
+
+[package.description]
+en = "A memoria de titulación of the Universidad Técnica Federico Santa María: a centered cover with the department, campus, crest, degree, and advisors; abstracts in Spanish and English; and chapters in Computer Modern."
+es = "Una memoria de titulación de la Universidad Técnica Federico Santa María: portada centrada con departamento, sede, escudo, título y profesores; resumen y abstract; y capítulos en Computer Modern."
+
+[[package.credits]]
+name = "utfsm_memoria"
+authors = ["Christopher Arenas"]
+url = "https://github.com/cristopherarenas/utfsm_memoria"
+license = "MIT"
+
+[template]
+entry = "typst/template.typ"
+citations = "ieee"
+lists = true
+roles = ["dedication", "acknowledgments", "other-abstract", "glossary", "appendix"]
+
+[template.details]
+required = ["title", "authors"]
+recommended = ["abstract", "keywords"]
+
+[[template.fields]]
+key = "department"
+name = "Departamento"
+
+[[template.fields]]
+key = "campus"
+name = "Sede o campus"
+
+[[template.fields]]
+key = "degree"
+name = "Título al que opta"
+
+[[template.fields]]
+key = "advisor"
+name = "Profesor guía"
+
+[[template.fields]]
+key = "co-advisor"
+name = "Profesor correferente"
+
+[[template.fields]]
+key = "english-keywords"
+name = "Palabras clave en inglés"
+kind = "list"
+
+[[template.starter]]
+sheet = "cover"
+text = "cover.md"
+
+[[template.starter]]
+title = { en = "Dedication", es = "Dedicatoria" }
+role = "dedication"
+text = "dedication.md"
+
+[[template.starter]]
+title = { en = "Acknowledgments", es = "Agradecimientos" }
+role = "acknowledgments"
+text = "acknowledgments.md"
+
+[[template.starter]]
+sheet = "abstract"
+text = "abstract.md"
+
+[[template.starter]]
+title = { en = "Resumen", es = "Abstract" }
+role = "other-abstract"
+text = "resumen.md"
+
+[[template.starter]]
+title = { en = "Glossary", es = "Glosario" }
+role = "glossary"
+text = "glossary.md"
+
+[[template.starter]]
+sheet = "contents"
+
+[[template.starter]]
+sheet = "figures"
+
+[[template.starter]]
+sheet = "tables"
+
+[[template.starter]]
+title = { en = "Introduction", es = "Introducción" }
+text = "introduction.md"
+
+[[template.starter]]
+title = { en = "Problem Statement", es = "Definición del problema" }
+text = "problem-statement.md"
+
+[[template.starter]]
+title = { en = "Goals", es = "Objetivos" }
+level = 2
+text = "goals.md"
+
+[[template.starter]]
+title = { en = "State of the Art", es = "Estado del arte" }
+text = "state-of-the-art.md"
+
+[[template.starter]]
+title = { en = "Proposed Solution", es = "Propuesta de solución" }
+text = "proposed-solution.md"
+
+[[template.starter]]
+title = { en = "Architecture", es = "Arquitectura" }
+level = 2
+text = "architecture.md"
+
+[[template.starter]]
+title = { en = "Implementation", es = "Implementación" }
+level = 2
+text = "implementation.md"
+
+[[template.starter]]
+title = { en = "Validation", es = "Validación de la solución" }
+text = "validation.md"
+
+[[template.starter]]
+title = { en = "Conclusions", es = "Conclusiones" }
+text = "conclusions.md"
+
+[[template.starter]]
+title = { en = "Future Work", es = "Trabajo futuro" }
+level = 2
+text = "future-work.md"
+
+[[template.starter]]
+sheet = "references"
+text = "references.md"
+
+[[template.starter]]
+title = { en = "Installation Guide", es = "Manual de instalación" }
+role = "appendix"
+text = "installation-guide.md"
