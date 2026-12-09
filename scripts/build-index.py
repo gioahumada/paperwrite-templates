@@ -57,6 +57,14 @@ def item(folder: pathlib.Path) -> dict:
     if problems:
         sys.exit(f"{folder.name}: " + "; ".join(problems))
     sha256, size = digest(folder)
+    listed = [
+        {
+            "path": path.relative_to(folder).as_posix(),
+            "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+            "size": path.stat().st_size,
+        }
+        for path in files(folder)
+    ]
     preview = next(
         (name for name in ("preview.png", "preview.svg") if (folder / name).is_file()), None
     )
@@ -76,6 +84,7 @@ def item(folder: pathlib.Path) -> dict:
         "preview": f"{relative}/{preview}" if preview else None,
         "sha256": sha256,
         "size": size,
+        "files": listed,
     }
 
 

@@ -184,5 +184,8 @@ Use these when they fit, so filters group packages; others are shown as written:
 ## `index.json`
 
 `scripts/build-index.py` lists every package for the store: its manifest fields, its
-folder, its preview, and a SHA-256 over its files (sorted by path, each as
-`path\0bytes\0`), so a download can be checked against it.
+folder, its preview, a SHA-256 over its files (sorted by path, each as
+`path\0bytes\0`), and each file with its own SHA-256 and size. The app reads it from
+`https://raw.githubusercontent.com/gioahumada/paperwrite-templates/main/index.json`,
+downloads a package file by file from the same place, and checks every file and the whole
+package before installing it.

@@ -27,7 +27,94 @@
       "path": "templates/blank",
       "preview": "templates/blank/preview.svg",
       "sha256": "32a4b8eb201169805f435e755e5f26b6b292e24a5c832e763d14b5be3c70cf76",
-      "size": 799715
+      "size": 799715,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "package.toml",
+          "sha256": "5e0ecb4fe55681ad9aae272ec3fef0d3c6277ad80a8e896017c976689ee35837",
+          "size": 1257
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "29752b2a2e05aa5eb5d6efa418c40276ad02fe43e03ea95f4b6134e72ae2525d",
+          "size": 397993
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "b9c4ee7bb487f0b1ee14d9e48315ed7902f52cdd549a5f016235de028a1808a5",
+          "size": 385320
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "9e680bb9859a6d83e868c4d2673c20fb9a6ee7f0423ef2eefeccecbd2704df45",
+          "size": 704
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "0e46e778d80857fbf6a58ad92945063a5597d67a510a913807d93c85f5a2e21c",
+          "size": 375
+        },
+        {
+          "path": "starter/en/development.md",
+          "sha256": "23c26f7292b060930a483ff70b91e825edcc085a5b3f536c3db4aeea08806ccc",
+          "size": 815
+        },
+        {
+          "path": "starter/en/first-topic.md",
+          "sha256": "9165b077d99aa46f837144d16f2291a539952c2980af09fb9d4ea3800853da41",
+          "size": 818
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "77acf9f19ea4fefa4012780ccc58921606b94288a7e19c1d6e1ae14e82c3896d",
+          "size": 945
+        },
+        {
+          "path": "starter/en/second-topic.md",
+          "sha256": "b20fab74ca157ff7cf8b8c2f4eeb781de00c746b9faf11a09e45a233fb42e376",
+          "size": 741
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "1510cd704c48fde147b76b4ed4969639be51d5847079919343ced53f44c82ce1",
+          "size": 710
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "9eaee685c1c633b6e7f4982d0f7324d575d35b31cbc286846c9c8df07554ccc3",
+          "size": 394
+        },
+        {
+          "path": "starter/es/development.md",
+          "sha256": "efd52a55cf72bec9f4db2f8619eb4b71f77b409c10e8328a0f1a050ff5a95dac",
+          "size": 846
+        },
+        {
+          "path": "starter/es/first-topic.md",
+          "sha256": "94ab3032a04c3d68a5af4c6c4b2b2fc2b391a925e2d594ed5599c2a6a7ef5e8d",
+          "size": 824
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "186c04f21fd862c11dd839ddb1323a53cd4b207a32f0e6f47a84ae5b939023e8",
+          "size": 930
+        },
+        {
+          "path": "starter/es/second-topic.md",
+          "sha256": "95de65a205d3e902f829d4fb6ad80449d34b79476e1f28172c9074c998b549b0",
+          "size": 756
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "ab93d61523d2347dbb1ef48eb724a785e1077d001260a796c4a5586887d464f6",
+          "size": 5214
+        }
+      ]
     },
     {
       "id": "ieee",
@@ -67,7 +154,154 @@
       "path": "templates/ieee",
       "preview": "templates/ieee/preview.svg",
       "sha256": "02c547222c691a7acd7345227c9add52e16fbafcb9473fbec898d5469a247610",
-      "size": 1075146
+      "size": 1075146,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "package.toml",
+          "sha256": "3e254d7be054114c5cc8b11aba46096f70f6f5d2a6ad41e4b281188b19604be0",
+          "size": 1634
+        },
+        {
+          "path": "packages/preview/charged-ieee-0.1.4/LICENSE",
+          "sha256": "dfe79207335c6df3c4b77acad796b204e713d9c3f16c2247f2d5ce4ca66d57b0",
+          "size": 878
+        },
+        {
+          "path": "packages/preview/charged-ieee-0.1.4/README.md",
+          "sha256": "9603664fe10fc80879c29bb450a11596bb39b23a8de817c6b5c90aa7e446161d",
+          "size": 3139
+        },
+        {
+          "path": "packages/preview/charged-ieee-0.1.4/lib.typ",
+          "sha256": "874df44320b3c60b9b09be60cf9e7ed006726ef502af39b0f4cdda5a30141ffc",
+          "size": 7160
+        },
+        {
+          "path": "packages/preview/charged-ieee-0.1.4/typst.toml",
+          "sha256": "6f0ea7299fb45bca5e3568a25906373a3ad90ec34bbddd1d4c1f67c3faff28da",
+          "size": 671
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "9f58190cd951998897b0a7ebb9e7580ed20917dd9f19a5fcb89aaa588e22d2bc",
+          "size": 513388
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "015d5abae65311519f63a486d6b67911310bb8c67d7e5c93156bf938c49af8f4",
+          "size": 529783
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "a9a7efdc5e1f11067516eb891192bc8837c36343f4bbe8863ace428df723fd8a",
+          "size": 485
+        },
+        {
+          "path": "starter/en/algorithm.md",
+          "sha256": "3a3d8f7d0a050d060e9e96d2bd9f120eeaab7d1c91bdcc99b9e44698274ca75d",
+          "size": 844
+        },
+        {
+          "path": "starter/en/conclusion.md",
+          "sha256": "acf9f859f1f31e23b2d7e8d07cfd7602efe57e2df128fe483319a62e0510bf2f",
+          "size": 767
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "2076afb22d5f7a5d7b323f195250ffe8c0f4e9675c5aa4d818623eb85235733f",
+          "size": 655
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "cccb81387484113d68a1e10e076fd54686a8096124c2888bf2aabba5edea2be0",
+          "size": 1022
+        },
+        {
+          "path": "starter/en/method.md",
+          "sha256": "10716658c449572860e076edc8b68ada27ff1618a3199c7a4460c7e310ffe583",
+          "size": 714
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "e2037ba1448f49d81009b74fb8936ced1b1050d87e92127dc380b8fb29ca0a2e",
+          "size": 763
+        },
+        {
+          "path": "starter/en/related-work.md",
+          "sha256": "a425c7dc18b33c64860de73d73a34f1a20e9e8a8570d1a64f61020ee3ef5af82",
+          "size": 852
+        },
+        {
+          "path": "starter/en/results.md",
+          "sha256": "636bf6af63a1382e6a0311cbe8fdf08fc82691b982bd6aa9be35f38524269624",
+          "size": 879
+        },
+        {
+          "path": "starter/en/system-model.md",
+          "sha256": "90eb1775530b861c75a85c4b7b42702dc346ef45a4bc786ccd8c314b88c4bb6c",
+          "size": 933
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "595f9f8f5253f712221222865f03dd6cf08a4c5ebeee637ce863a82d0f578ee3",
+          "size": 516
+        },
+        {
+          "path": "starter/es/algorithm.md",
+          "sha256": "8ee7f04d3a5022f5b25a9e289ec5ea5ebb56c8c53a8e7cc2d02942fc7458a4a6",
+          "size": 847
+        },
+        {
+          "path": "starter/es/conclusion.md",
+          "sha256": "2f057e31e9162874c28f03754b362adcb58e50e782bb0d9dbb3a283f463c1a0d",
+          "size": 788
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "6be4781c5b6ecc23eea45ecce4ab1e1117399fa12b3b64cd291229dae533bc62",
+          "size": 756
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "305ca986ce720fec09c009e2fddb09bad3a2a130317bdf9d7cef1cc195031a92",
+          "size": 1061
+        },
+        {
+          "path": "starter/es/method.md",
+          "sha256": "2c3e1789ec7c412422903a8f6420aba6b91ef40bf4ef781f04b1810bc705a93d",
+          "size": 714
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "e2037ba1448f49d81009b74fb8936ced1b1050d87e92127dc380b8fb29ca0a2e",
+          "size": 763
+        },
+        {
+          "path": "starter/es/related-work.md",
+          "sha256": "4391255b6e607cd694617e2bd98f80fcc9f3dd0f9b01ea14430c51c26b8b019e",
+          "size": 868
+        },
+        {
+          "path": "starter/es/results.md",
+          "sha256": "a06c8cd2f2ca64cd911139b1302cd2a8104561b181182334cfdaea895b72dc7e",
+          "size": 892
+        },
+        {
+          "path": "starter/es/system-model.md",
+          "sha256": "4e03bb9347e10ff06bbe77ef5a0b1c1ceff1f20be95ebc5c8015c65c81d86ee9",
+          "size": 946
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "593ce40aedf3e8678d352ca4401b5f4de3a2006cd4ae8003c8111125fc0663ec",
+          "size": 1355
+        }
+      ]
     },
     {
       "id": "elsevier",
@@ -121,7 +355,259 @@
       "path": "templates/elsevier",
       "preview": "templates/elsevier/preview.svg",
       "sha256": "7a83e33202d2284c1fd671fdce080c363cba5329f2003f124877bbccd383b441",
-      "size": 961172
+      "size": 961172,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "package.toml",
+          "sha256": "48aa6f480ad27ee7d40a847f607e6c67cf9f3bf197590ca43ad0860a05b437ee",
+          "size": 1984
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/LICENSE",
+          "sha256": "8434983f23ae0c6024d7d8b4857db5d9e82e6540ad7622e5ecd03225a6c41fcb",
+          "size": 1088
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/README.md",
+          "sha256": "708e7c84d26a17c10ff20c703e4ff6e774b9883281057dd2f03e0267a10be5dc",
+          "size": 3229
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/src/els-environment.typ",
+          "sha256": "627ec90a9a68710b6db80cc63c8c01598a4c6b647827ea84bd1d96e0008710d3",
+          "size": 704
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/src/els-globals.typ",
+          "sha256": "24be68ae3c7637b9b8bb861190d8d20f613ecd2b98871395128f685dc3641f58",
+          "size": 1442
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/src/els-paper.typ",
+          "sha256": "f717603ec257afaf6f3072fcb6d5f73f236258864196986bc52076ad85006153",
+          "size": 688
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/src/els-template-info.typ",
+          "sha256": "58c143351804442f624db7dd3c0d7a7f64a5c577f7283e74c4eedf4206725717",
+          "size": 3465
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/src/els-utils.typ",
+          "sha256": "e270f3e1e812db997bb606010a6908c0ab8d1e8b85b6305352f8f525630aea16",
+          "size": 509
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/src/elsearticle.typ",
+          "sha256": "1a501c666f37bb7ea8508f8d12e361b169886325585f0069b8ac86f99481c00d",
+          "size": 5665
+        },
+        {
+          "path": "packages/preview/elsearticle-3.1.0/typst.toml",
+          "sha256": "ceabbd795fcdd5d8dfab6a206327a3873af329721b20313542cd26ddcb8bef92",
+          "size": 365
+        },
+        {
+          "path": "packages/preview/equate-0.3.2/LICENSE",
+          "sha256": "55691002a38079262f794148c3303f5166d48dcfafcaba4c9815cd7552157380",
+          "size": 1075
+        },
+        {
+          "path": "packages/preview/equate-0.3.2/README.md",
+          "sha256": "bcd6a471c6524353c1dd3cca919dec78fba35382f82bd28bce230de4ccc8bde8",
+          "size": 4344
+        },
+        {
+          "path": "packages/preview/equate-0.3.2/src/equate.typ",
+          "sha256": "ac03ab401c9c057bb76c6f49e764126760c47ac63eff9179af6f62735b960676",
+          "size": 23015
+        },
+        {
+          "path": "packages/preview/equate-0.3.2/src/lib.typ",
+          "sha256": "3eaf0866184d42d8bb951f048c73e190cba5208cc1abce63b072d2ac3289a6c6",
+          "size": 42
+        },
+        {
+          "path": "packages/preview/equate-0.3.2/typst.toml",
+          "sha256": "92f97a7307b415bfc78471e8b568bfa2d5789e34f8166da97e230de4102b7dba",
+          "size": 481
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/CHANGELOG.md",
+          "sha256": "caa68783ffcaa7c68ec1108455af87c51c78bf4ec35d4aefcdb51b1972d275ce",
+          "size": 1428
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/LICENSE",
+          "sha256": "64070494000d39423addb12f933afc900a3a04c8b7e49fe9d80a3b02bc9f9772",
+          "size": 1079
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/README.md",
+          "sha256": "d40132899fab4e4b89ab65211ffdbf74ad5aedb1cc3fd56a0d7333c5d34ccc14",
+          "size": 1063
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/assets/i18n.toml",
+          "sha256": "0bc009355d39880748716309f771724ea2fccfd30a0f4eee84b239a7e2f8ffd7",
+          "size": 2179
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/assets/showcase.png",
+          "sha256": "14252dbc3aa0ff1e160b1e5fc6dc3ffb81656a5bb4c2313a4250b1e93c89f3d6",
+          "size": 404505
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/src/default.typ",
+          "sha256": "0d2d4867206094e60251306dc6adc00c498a7cbacadcbaf4bacde1bb1c92d461",
+          "size": 946
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/src/lib.typ",
+          "sha256": "3aab0d4446e1ef62a2d67b2e97838891ba0c499c817e57a10500319dbec153e3",
+          "size": 11624
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/src/util.typ",
+          "sha256": "90780c0efca6d57d3fb03f5637f67a38ca760f7d9563162a5c43b850b889fffa",
+          "size": 4047
+        },
+        {
+          "path": "packages/preview/subpar-0.2.2/typst.toml",
+          "sha256": "315511ac0aeb55ea1cedebbad72b31985ad59a2b0d11123689864d0f61cfe2cb",
+          "size": 308
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "4d8bb9960e695f3266459f94d68d4e5a114fe0b739a17e5c17c6b4510665ab0c",
+          "size": 234159
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "73fe2b6cba12c2d61f0367aa32b460c759538a03304eaaca2477d788cc909248",
+          "size": 232863
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "576847277e1e5489c0a72682fed05c0921d4d0781313f7e259a4d16d056cefaa",
+          "size": 485
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "6c5b76981cec8595aa884e3ea56b8a4a775c0b003596f3ced936a27788d4655f",
+          "size": 715
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "efd108d3e13eb6f61eab28261607ee87bbedcb03117a486b55f6db96b7e94915",
+          "size": 625
+        },
+        {
+          "path": "starter/en/data-collection.md",
+          "sha256": "817fb06369eb59df271b386ca4707d532ca2485ee5532b5497c8dae9e67cdfac",
+          "size": 742
+        },
+        {
+          "path": "starter/en/discussion.md",
+          "sha256": "f83ec60ec2833df341aaf7ebec9f4a37527c44f3c5db990a479eab353f7751ab",
+          "size": 831
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "a0f69a0b8ba6f786a67c2b61a70e991e7e682005bc63a19bd5fd34b03cc6e62b",
+          "size": 1048
+        },
+        {
+          "path": "starter/en/methods.md",
+          "sha256": "e525d044f5e81d2c592e41bb39a17f70ed5022b0683b430265c7f49050543b1d",
+          "size": 765
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "7fae0d06cfeef9939e69686e27662beea6ffb66e71041d81e25a5f4e9eeb6d4d",
+          "size": 634
+        },
+        {
+          "path": "starter/en/results.md",
+          "sha256": "fc3cfbe7f6fa0ec8fb0beea5c6ec5535e2eacf528d81519faee6b85ae91d693f",
+          "size": 894
+        },
+        {
+          "path": "starter/en/statistics.md",
+          "sha256": "c14fca706e36ee2bf6cc60750e3276419d0d4ef7bfe36c5d8165faaf04558bed",
+          "size": 735
+        },
+        {
+          "path": "starter/en/study-area.md",
+          "sha256": "ea1c5b5d64836d731919d182ee0f10ae79b06ea0974aa15ebe5bf31b0bf2cff0",
+          "size": 743
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "394de93c7f1b9902bd8f77f09f0003178187ee0a038a7f0bb397667f65cbb017",
+          "size": 518
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "fb48efa2fd196385bfda333e8f37032f8a57e28b261f238a7a1309eb9ce4fee2",
+          "size": 729
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "7d8c5a1bdd866a5a17ff85c329d93f2a1e20a7b9198e4a08be3f6e1df7e021f1",
+          "size": 669
+        },
+        {
+          "path": "starter/es/data-collection.md",
+          "sha256": "82699b05c29e2563a36b237c9c74f4e2bd1870cc202ef461193532c176717684",
+          "size": 764
+        },
+        {
+          "path": "starter/es/discussion.md",
+          "sha256": "1e1c4190fa9e3410709072a3e0cdd3aa6d5f4162a00f04bf86769655ced198f8",
+          "size": 857
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "214ea0a401142ad3415a3a48bdf90ca6c5a3158bd41cab61dee8a29831b0925c",
+          "size": 1083
+        },
+        {
+          "path": "starter/es/methods.md",
+          "sha256": "61d3cb60783277ac76b263c99855d118f56d4af55e7664e1c134ce7ff53f1e37",
+          "size": 767
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "7fae0d06cfeef9939e69686e27662beea6ffb66e71041d81e25a5f4e9eeb6d4d",
+          "size": 634
+        },
+        {
+          "path": "starter/es/results.md",
+          "sha256": "daa2608e75ca7c04260a258e25b2f3ff7ac6c4170491c9e10393a930dae628e3",
+          "size": 910
+        },
+        {
+          "path": "starter/es/statistics.md",
+          "sha256": "a1b37408c2aa69f1d6714f49b01d29f5da1b05ee6cb04d180237711ee2dc01ec",
+          "size": 748
+        },
+        {
+          "path": "starter/es/study-area.md",
+          "sha256": "9c2197e5947d66ffcfc9677e9f3c3cd46418f854474937d87b563339a065c8ad",
+          "size": 746
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "ec7f086db191d5ed779ea79c78133afbbfb145e9d73437c7cfaa83da16c34e33",
+          "size": 1160
+        }
+      ]
     },
     {
       "id": "springer-nature",
@@ -160,7 +646,144 @@
       "path": "templates/springer-nature",
       "preview": "templates/springer-nature/preview.svg",
       "sha256": "1efa368c41ad48e46c0d126bb41b48b76c29b8198ab5e7b128aa306d32d50948",
-      "size": 695696
+      "size": 695696,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "package.toml",
+          "sha256": "bc44367138a05a8308d74bbb522be7a6bc5b19fe6cb260ad939a3ab67a5d557d",
+          "size": 1621
+        },
+        {
+          "path": "packages/preview/stellar-springer-nature-0.1.0/LICENSE",
+          "sha256": "74d24a24989cb79786bce02e279da17d98772e0e03ee457b3105ab0d5a5f3114",
+          "size": 907
+        },
+        {
+          "path": "packages/preview/stellar-springer-nature-0.1.0/README.md",
+          "sha256": "1e3ae9ee7ac4c50efe7b6a45b51d735fa532a2cfa6eb5f3de5bca91f8c8cebd9",
+          "size": 3961
+        },
+        {
+          "path": "packages/preview/stellar-springer-nature-0.1.0/lib.typ",
+          "sha256": "28243614ed17965e569d3c5d98a889bf8156aaa3dc600fb0e566ff6adfe1db36",
+          "size": 6651
+        },
+        {
+          "path": "packages/preview/stellar-springer-nature-0.1.0/typst.toml",
+          "sha256": "94e1a0aa7dbf64c8244b22c951caa78e436190bdb1ead7f225a348c773f7872e",
+          "size": 630
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "16298cf881bb1eb4c20f67caa21e2f968ebab74766bc46f7d9eecd813de30b9b",
+          "size": 326975
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "69db889e9d3776f0dd1cbff6c37b5cbac7e07e3834217e3965ae0408c728fd7c",
+          "size": 339758
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "ab98ac25abf5e11280b7bdfb41aca5f9d276701122250595992f70224eae4bd1",
+          "size": 448
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "d91170501c6bda5972eea53ff3253ab92e43fd38faba47ddcd1028c5dc3a9d61",
+          "size": 590
+        },
+        {
+          "path": "starter/en/discussion.md",
+          "sha256": "13adf6589a4adf9f680250894b0675579f31eda1c8d9ac5042619360e3670bb5",
+          "size": 775
+        },
+        {
+          "path": "starter/en/intact.md",
+          "sha256": "750fc771f265d1c64418db30e9d573e69aacd4f4d40841bd8b602866b94eb6a2",
+          "size": 724
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "137cbee83d93ba60a8c01055ffa024685e594fc64efe5dcf96c8fe96b7a9d021",
+          "size": 844
+        },
+        {
+          "path": "starter/en/methods.md",
+          "sha256": "fd69321cf89cc4359947e4542d128c4bc6de2b759585f396673b817ce9b56310",
+          "size": 849
+        },
+        {
+          "path": "starter/en/phase-shift.md",
+          "sha256": "ed22815a57d6ad75dd646b1dc929fdb66971caaf7300e504ad99aec0ee792621",
+          "size": 806
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "47375c907e6a7a538ba3052ee3e0cd08ccef7c544cf6485c1f817a290f551acc",
+          "size": 572
+        },
+        {
+          "path": "starter/en/results.md",
+          "sha256": "89c79491f0b1b8be2507d94662537bd51f7ae438309681047933dcc1597a92a1",
+          "size": 709
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "a6157ff69913c9262da876df0e2a7ba51a130d6db1ffe391a3b92fb074979f79",
+          "size": 490
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "1d59423333b28410157f7c4e8453bd43a2e1f7bb977a3300517799750e9d1834",
+          "size": 635
+        },
+        {
+          "path": "starter/es/discussion.md",
+          "sha256": "d9b41cdc79900627d2f88d40890cb26b511dba6c900d63c756ade869cd775b0d",
+          "size": 810
+        },
+        {
+          "path": "starter/es/intact.md",
+          "sha256": "58f37eeb60e3b8f2d468705231df6b76733da2d93a8709e07e66296cc96ad629",
+          "size": 724
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "c7dfb1cb60c3fa15636cab767861acb6ff8b06fa0abb58ebd70bf7bde19bbff7",
+          "size": 877
+        },
+        {
+          "path": "starter/es/methods.md",
+          "sha256": "b188b0b3ce8117df2dddb5489918cb9d0acb6da1ff9b6053872e945724028c19",
+          "size": 897
+        },
+        {
+          "path": "starter/es/phase-shift.md",
+          "sha256": "ba5fe3334f07faa6e88e3b5f51e0efc42eae035139a046d71768b92a5c84fe00",
+          "size": 804
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "47375c907e6a7a538ba3052ee3e0cd08ccef7c544cf6485c1f817a290f551acc",
+          "size": 572
+        },
+        {
+          "path": "starter/es/results.md",
+          "sha256": "7051772ba0f4e722599730af099f08b0b9ef8836e4c0d8315c291296164dc000",
+          "size": 731
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "11bd05a6a50ecc4295714b413b8b805f3714295e933fa42a59c5fd412762c9fd",
+          "size": 1263
+        }
+      ]
     },
     {
       "id": "mdpi",
@@ -198,7 +821,174 @@
       "path": "templates/mdpi",
       "preview": "templates/mdpi/preview.svg",
       "sha256": "455c9d17fa57aed8e2979899d17c256a5483910057f4a7c6d53c36a683a5da47",
-      "size": 906038
+      "size": 906038,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "package.toml",
+          "sha256": "3a0cafc6e04c77dc83ed33867d713e8a4927de60973fe37ae18a10e402f5c1cd",
+          "size": 1670
+        },
+        {
+          "path": "packages/preview/splendid-mdpi-0.1.0/CHANGELOG.md",
+          "sha256": "550bad3f29cebeceb8ee63ff23b80a6d884b027f889bd25b0b101eee2628933b",
+          "size": 233
+        },
+        {
+          "path": "packages/preview/splendid-mdpi-0.1.0/LICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+          "size": 1211
+        },
+        {
+          "path": "packages/preview/splendid-mdpi-0.1.0/README.md",
+          "sha256": "9e722dca0b0664076e07a7b4710a99bb059520c1370c9ed57c8c9cf83a639d4b",
+          "size": 2291
+        },
+        {
+          "path": "packages/preview/splendid-mdpi-0.1.0/src/ijms.png",
+          "sha256": "ac91bedc361b0676b3eb9bb495aa20acbf95909eff70d92a1c88135f38e8083a",
+          "size": 7528
+        },
+        {
+          "path": "packages/preview/splendid-mdpi-0.1.0/src/impl.typ",
+          "sha256": "bc73f5e8050969a50185540d5042cc819055778a0fc1bad04401caedfb359d99",
+          "size": 1984
+        },
+        {
+          "path": "packages/preview/splendid-mdpi-0.1.0/src/lib.typ",
+          "sha256": "5f76f0581804420d352c16aabbff19f4a7e1d0ab858e94db1c7b61b9e43194fa",
+          "size": 40
+        },
+        {
+          "path": "packages/preview/splendid-mdpi-0.1.0/src/mdpi.svg",
+          "sha256": "b0510127f7231bc45a1f2df7c187d907015c5fb0765f0c4d6ee99d5a31a0ef9f",
+          "size": 1422
+        },
+        {
+          "path": "packages/preview/splendid-mdpi-0.1.0/typst.toml",
+          "sha256": "281c0641b13dde5d4aa280471be114eb858ca2b95345aa849c070b3f9937273b",
+          "size": 680
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "4a0174a4e9105ff9df2a01a31cb43971c068d3d15adeddf3dd629f4b969e13ef",
+          "size": 438073
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "7974d18a9d919f05c12dd729b1704cbdcc46520b4f170e18ba52c3f41d3807f5",
+          "size": 433648
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "afbac0d744cc0f87dfb69fc953bdaa57d97bddf64c0f2f2bf46472d0f9d2fd26",
+          "size": 464
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "50637e9872712c6ce721bfedec91a3e30970d64c8c172365cf45db2ab90ecf52",
+          "size": 730
+        },
+        {
+          "path": "starter/en/conflicts.md",
+          "sha256": "1357d12b208b133e0996d0af2aed6867c6eca41e495737f42af95cc7f1ee9303",
+          "size": 667
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "c6d6543c95e4720c0c76c518d5cb6d0c9cce4dacd9018914290c8ae9dc7e3cbe",
+          "size": 609
+        },
+        {
+          "path": "starter/en/discussion.md",
+          "sha256": "c79c45cb8cdf734367dbdc7719c1af0bc9ad37b03a19cba8d9c2eeaa9d7793fe",
+          "size": 797
+        },
+        {
+          "path": "starter/en/funding.md",
+          "sha256": "115d3dd326760767c030eede6aa5c61d0117cec0080aac44d512077f0abb72b6",
+          "size": 701
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "20c4209e1f39613377d50f8ed649eabf5c0071e99222ffc62c2b1dcd328ca2e6",
+          "size": 904
+        },
+        {
+          "path": "starter/en/methods.md",
+          "sha256": "974996cf5f953a684ae67a26c95e2180426ea3ef256ae8df491c921ab4fb49a2",
+          "size": 888
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "f85f628fb6834c86a47e1229898df292ac4a04a4263df822d946741a77092f1d",
+          "size": 684
+        },
+        {
+          "path": "starter/en/results.md",
+          "sha256": "a014946174ba08e157816551f9b12f2ef73855b0fc5d4b3586c8216dacaf2f26",
+          "size": 906
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "0fd6b6b0d0cabfa2c523aed8168c8350a36c8fb4ce3f153c81bdbab9e6265316",
+          "size": 499
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "8fa98092fba0ecbdc1c7745c14621091c58fb6e319a1efa8506ab00f7b9c5dc1",
+          "size": 745
+        },
+        {
+          "path": "starter/es/conflicts.md",
+          "sha256": "e813e9c215f8ccb97ecf3a7453a40dde246388c8615e5b6b181dd26fa7d24556",
+          "size": 675
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "a1b4b1a5726524b7a351d2ef1ba4d8f1af85c9a671b5d939963a8e27a4b94af7",
+          "size": 621
+        },
+        {
+          "path": "starter/es/discussion.md",
+          "sha256": "0da0975876149b61810efd8269efb9a309abfd354466470051d5c51b49a19378",
+          "size": 822
+        },
+        {
+          "path": "starter/es/funding.md",
+          "sha256": "52725b95522bed9b519f7a9eff4bf01f762f94075d12b970ef56884cee78db25",
+          "size": 725
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "091bd52c8dbdfd10b0b4ea6281549738c57988e29e939a829ab5365c843b209a",
+          "size": 923
+        },
+        {
+          "path": "starter/es/methods.md",
+          "sha256": "a3aef29bf5e771824394accdf915dd7af1719d6b06d6e45e9fd17bee962a9f5d",
+          "size": 912
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "f85f628fb6834c86a47e1229898df292ac4a04a4263df822d946741a77092f1d",
+          "size": 684
+        },
+        {
+          "path": "starter/es/results.md",
+          "sha256": "4f8f9c530219bae0002aabb6f03e8ad67ad352c9e83d0fc8fff70376a5441d1d",
+          "size": 909
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "d5c1e5663e4dca948d479835d56ca4fd216830845b848c21600e93151d78c7bb",
+          "size": 1320
+        }
+      ]
     },
     {
       "id": "resume",
@@ -243,7 +1033,149 @@
       "path": "templates/resume",
       "preview": "templates/resume/preview.svg",
       "sha256": "5f1c3d109ccab5f2ee50f13eeed70818c526c53e73ee3a9ff564909e04890e95",
-      "size": 435223
+      "size": 435223,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "package.toml",
+          "sha256": "e33babc1a4e387985dc174f6d56cbdbb2c7542d2317e1b73b4150a0d840e2dd6",
+          "size": 1482
+        },
+        {
+          "path": "packages/preview/basic-resume-0.2.9/CHANGELOG.md",
+          "sha256": "fbe9acd81159436f6461f9ff8d62b3d324695066b9e35d0530fc048cb3780cb2",
+          "size": 2138
+        },
+        {
+          "path": "packages/preview/basic-resume-0.2.9/LICENSE",
+          "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+          "size": 1211
+        },
+        {
+          "path": "packages/preview/basic-resume-0.2.9/README.md",
+          "sha256": "0bad9bef25fac19a75bd37fe74ead4790c22d351fa35701397c74198e4ab008c",
+          "size": 3080
+        },
+        {
+          "path": "packages/preview/basic-resume-0.2.9/src/lib.typ",
+          "sha256": "c591c3a6065acc9379218ca2a471a8b94e321c646ed6b2925e2c76d69c2b8435",
+          "size": 153
+        },
+        {
+          "path": "packages/preview/basic-resume-0.2.9/src/resume.typ",
+          "sha256": "1ec921af307a02f0b9946074b797148f711441aa8df435dfb4a61d22fd6baa0f",
+          "size": 4621
+        },
+        {
+          "path": "packages/preview/basic-resume-0.2.9/template/main.typ",
+          "sha256": "2ddf8cd77bd24d0beaeb8836ea14239c1bdb2b4e1fcb78d803b358c1e6e40ea9",
+          "size": 5888
+        },
+        {
+          "path": "packages/preview/basic-resume-0.2.9/typst.toml",
+          "sha256": "378c5d6ea0a9ba27689e790ec6ce3eaf24e9a51441d06f1e1d4c84511161d1d5",
+          "size": 624
+        },
+        {
+          "path": "packages/preview/scienceicons-0.1.0/LICENSE",
+          "sha256": "496f99a772f5c10978d204cb7af16ade6d9eef791b4fc0902120c25fdc0ee937",
+          "size": 1086
+        },
+        {
+          "path": "packages/preview/scienceicons-0.1.0/README.md",
+          "sha256": "9789f2eb911b017b63221169b30f8681f3051221cc2430fe9bd2b5c0208f81b5",
+          "size": 1613
+        },
+        {
+          "path": "packages/preview/scienceicons-0.1.0/index.typ",
+          "sha256": "6835aad579edda940af90cefc4c24a7c247aeef2316f234d9fa4b9af6ba44956",
+          "size": 25551
+        },
+        {
+          "path": "packages/preview/scienceicons-0.1.0/typst.toml",
+          "sha256": "258c886151c4e1adf2543949edbeff245384c064caecef6472de2a7b174ea31c",
+          "size": 255
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "151252b631796115bd22aa45a25965cccb93034d34e196cabe7396a6c791fd8d",
+          "size": 202671
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "729a29efada9eeaba15e5b5bdf1ee2f69167048bb67b9dc691305750764437f4",
+          "size": 179898
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "a92f085254fddd4b26891ab66df948dad6e701d6e9566d90bbf6e483d318e3a6",
+          "size": 275
+        },
+        {
+          "path": "starter/en/education.md",
+          "sha256": "eaf182e2f20edee642ff7a965e5489a9c3e037d3075ce2d0ad046c4331e6ed3d",
+          "size": 126
+        },
+        {
+          "path": "starter/en/experience.md",
+          "sha256": "ca78ad1976346876369ac92ff64cc28f58855d52f35b6fd9223d07d34e23d367",
+          "size": 303
+        },
+        {
+          "path": "starter/en/profile.md",
+          "sha256": "07524e224038f89a7977514608f5d49110a3988c5144d18b503a1acbff9e2be8",
+          "size": 256
+        },
+        {
+          "path": "starter/en/projects.md",
+          "sha256": "507c67f670128dd754140fcfdfbc1e9f1797462e653b22645eda1df5e49570ad",
+          "size": 152
+        },
+        {
+          "path": "starter/en/skills.md",
+          "sha256": "1710a9b2af3ac8d286a946a4cc7b131a889006223d52ee3bfedabb1028ad8998",
+          "size": 136
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "d8c06f95c952755cd39e32867d56cfac8db651866d2e4377b0c268f1161c6b25",
+          "size": 287
+        },
+        {
+          "path": "starter/es/education.md",
+          "sha256": "696243656bd168a6cfdcb361e42fc1fd71f90c9e7efccc7a8c8e85c47db3aa89",
+          "size": 149
+        },
+        {
+          "path": "starter/es/experience.md",
+          "sha256": "e44e52012ba1abd6a5b4099c00a68e09f17822e64c47f9016a5bc3e629c1e2c6",
+          "size": 358
+        },
+        {
+          "path": "starter/es/profile.md",
+          "sha256": "95f5a73478e3fe420ea11208aa2243d069919544b2b901be5a9405dcd44bd212",
+          "size": 301
+        },
+        {
+          "path": "starter/es/projects.md",
+          "sha256": "bd2d4a0e9c6e3e7a92cb4f57c38b60ec751c62547691592347b9a52665a66df9",
+          "size": 196
+        },
+        {
+          "path": "starter/es/skills.md",
+          "sha256": "602326784083ffbf600479721912697045e6c4fdfb52d3186c8334497fdb7bf2",
+          "size": 145
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "e7cf590e34a69b0624bde53e39012665b1a65c40332be5fe42f4611522e5a300",
+          "size": 1195
+        }
+      ]
     },
     {
       "id": "uc-report",
@@ -280,7 +1212,129 @@
       "path": "templates/uc-report",
       "preview": "templates/uc-report/preview.svg",
       "sha256": "96e3b2546d475337c683b2ee080e3221cd431efdcc1985f8979fb3b492dd4ed4",
-      "size": 658993
+      "size": 658993,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "2a7117c2c26a453be8bc38f51a9202c7b271a5f35658c639f05013afc6832056",
+          "size": 2521
+        },
+        {
+          "path": "package.toml",
+          "sha256": "541c3e9fe3c50c2e914062212d3e8cb673aa55f7d1c8e0b6ec751e827192cdeb",
+          "size": 2123
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "11a9de7814e587308edc08c8faee2b945582958337cd38d7a6e9ae4dcb79f62a",
+          "size": 258962
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "9796b9abde966c90656dd73ba40c3af4a0c9b90ac027a1745687125ab68c4821",
+          "size": 249298
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "47b20ff1aebb57fde3b264043163a0275ee01c17c111f489ea4b556731f77b17",
+          "size": 562
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "57e88153b6681c11a811b12688c3438ac0ebdc1e5573de3233ccca388d324fbf",
+          "size": 292
+        },
+        {
+          "path": "starter/en/discussion.md",
+          "sha256": "60c04b775b232c46a2a091ac69244904b833e5b1e1e85b4fe9e97f5029f5fb3f",
+          "size": 571
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "8168b022ba7ca2eb09d4aa8f4f354606f3bf9f88a0420757a180c55967b6868b",
+          "size": 655
+        },
+        {
+          "path": "starter/en/methodology.md",
+          "sha256": "b14dbf6d7c21b03b659a4f23a631e651c479fcea34b8dc19b6a616f03f9eb918",
+          "size": 545
+        },
+        {
+          "path": "starter/en/procedure.md",
+          "sha256": "bca578e0e19606addb9183ee73a25568d14d40ca31881103a6d161a066a52966",
+          "size": 613
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "c5bc9ff5e23d261dcb9e5ae00a97eb2bfc471798bdf1b20592251d920a343464",
+          "size": 516
+        },
+        {
+          "path": "starter/en/results.md",
+          "sha256": "552c5bd5b1562bf4306d1cf8f322db18440b69b65a8c53d06f99d51b629be8ea",
+          "size": 728
+        },
+        {
+          "path": "starter/en/setup.md",
+          "sha256": "2825e6826bce6088be43d6230f117b82a88f6a7406e451a8e0bcb0e3505a7d23",
+          "size": 553
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "a9cbf9fe74b61fb92c4c7f1079174d159a1c6f90bae7b5481d378b8a716f4d7a",
+          "size": 570
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "f584939643fb83e5aa914b6685725cf4ae3a99047afa367d684d05adcc9d1e6a",
+          "size": 300
+        },
+        {
+          "path": "starter/es/discussion.md",
+          "sha256": "12cc55a139c0f226b53eb7ea7eab2e9225ba70c722a5ff38224dc1d5b8e044dc",
+          "size": 589
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "362a6c8f9405a5b2e7bd7c8fb47ec5fcc1dc115baf399e5aca18172c502c5691",
+          "size": 696
+        },
+        {
+          "path": "starter/es/methodology.md",
+          "sha256": "524b5837ce30892b95da62a88bf3ea3f6c8362a523afdb9bb2b09b05343facf3",
+          "size": 563
+        },
+        {
+          "path": "starter/es/procedure.md",
+          "sha256": "d2155f93989b76b17b09bcdea9b2ac0cb83eecd08764c06ea8794eb379f04f40",
+          "size": 624
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "e65cd556ab9592b5d5e107aac69133d2b91ce1ece5b7d489217aae0e0e339c6a",
+          "size": 515
+        },
+        {
+          "path": "starter/es/results.md",
+          "sha256": "774a1374db3ae89dab6cf4623bca6ff5de09db47dbfef11c4cc4eb2b15075dc2",
+          "size": 740
+        },
+        {
+          "path": "starter/es/setup.md",
+          "sha256": "0c4b0e79ca4272bd860a5707b0130151bd2e864cd8d77b76f10916aa4a7a75bf",
+          "size": 571
+        },
+        {
+          "path": "typst/logo.svg",
+          "sha256": "502b9313ab99bf8b748efe93d81a5d9c7e929daefce6d856ccfa08f3a093e1ec",
+          "size": 131295
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "1e38ddd2ac2155ad69df35e269f3278cdbb438ed27c7cf45de9ff8d496dda599",
+          "size": 4591
+        }
+      ]
     },
     {
       "id": "uc-internship-1",
@@ -318,7 +1372,254 @@
       "path": "templates/uc-internship-1",
       "preview": "templates/uc-internship-1/preview.svg",
       "sha256": "5a796110f820628a7dc16ee84767620e77aacacbcb9266cc9ffc9e82f531a205",
-      "size": 621330
+      "size": 621330,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "2a7117c2c26a453be8bc38f51a9202c7b271a5f35658c639f05013afc6832056",
+          "size": 2521
+        },
+        {
+          "path": "package.toml",
+          "sha256": "53145d4cec232b598a9db7dedcd01f879b785580a4ddfc4373c081375359ba80",
+          "size": 4144
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "f5dc66a90c35768e336b5381668d6b40f847849c2bbcb2dfb6eebbf08ab129ef",
+          "size": 232562
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "bcc4f03c551a24b794ab36d3e7635f8d84a0aa3d6a42f6359c3a8059330713a1",
+          "size": 230356
+        },
+        {
+          "path": "starter/en/activities-during-the-internship.md",
+          "sha256": "fec79601a6b1f65bb8904bc49820badd5a75be62fc15e04e24e288ee378ade88",
+          "size": 511
+        },
+        {
+          "path": "starter/en/adapting-and-an-opinion.md",
+          "sha256": "6e206d7f5cadeac6d42ea83e298df5940656e1bf989399bbcf0ee163a75a1488",
+          "size": 288
+        },
+        {
+          "path": "starter/en/compared-with-the-country.md",
+          "sha256": "2ee2401a3fa7a849ddab117397773af1f1d71f62ad326817684ce4ad69be7f16",
+          "size": 323
+        },
+        {
+          "path": "starter/en/conclusions-analysis-and-suggestions.md",
+          "sha256": "7ddd6c861309916342309308443ccf6f1a54f203374cb07e8f358a5ca45619cd",
+          "size": 516
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "80b7893aa198094727bd94759fb0b558ed09ca16348e172d3939a4db4dc0583f",
+          "size": 127
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "12bfd8fad8a40b24c25a4d28f365402d0e1acd9a6ed769ce2629548212aad585",
+          "size": 579
+        },
+        {
+          "path": "starter/en/main-lessons.md",
+          "sha256": "c87872e6bb5d2dc2a6d29a298bc06883e9ce0f86b7a440c80ef34d3a3b98a916",
+          "size": 276
+        },
+        {
+          "path": "starter/en/managers-and-workers.md",
+          "sha256": "db50327644426f97904435d91ffe948fcfac18d4638c051667cde47ac7bf0cc9",
+          "size": 499
+        },
+        {
+          "path": "starter/en/organization-chart-and-work-area.md",
+          "sha256": "00270bf5c4956e704effbd415d270772b2ecd667105a7a93e77ed2e73b19ca75",
+          "size": 296
+        },
+        {
+          "path": "starter/en/overview-ownership-and-location.md",
+          "sha256": "3deae8e3a32e07c01c94e32c050588b0e1c61f20bdbd87bfab38139022e9f822",
+          "size": 297
+        },
+        {
+          "path": "starter/en/pay-incentives-and-training.md",
+          "sha256": "662530fb06bdbec3f23af545ad23e1ef626f9782793dcb200b7ac5dc91fd82eb",
+          "size": 293
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "e059ab40c060635413457dbc8ceb75165caefbbb8d82669fe50b5c460f438808",
+          "size": 256
+        },
+        {
+          "path": "starter/en/relationship-with-the-workers.md",
+          "sha256": "4feed62c853602db727b474dd064c3c7566e6a0c0f7c365ad1633e35aeb283a3",
+          "size": 293
+        },
+        {
+          "path": "starter/en/size-business-and-products.md",
+          "sha256": "b618a38c146e559cf294597b7f71ef000e77f6e0ff7fe1993d643c155d4ae885",
+          "size": 292
+        },
+        {
+          "path": "starter/en/suggestions.md",
+          "sha256": "945bb8edb7f5b940ec5df397fd16883b622e26a747c428606b6a617dfe332881",
+          "size": 275
+        },
+        {
+          "path": "starter/en/the-company-and-its-structure.md",
+          "sha256": "170c007f7f42d185bef61698b0b249f6b830f21242580c196ce0f3f7d1d7bbc0",
+          "size": 508
+        },
+        {
+          "path": "starter/en/unions.md",
+          "sha256": "10c5f2b6fcefc295963a9da620b431d1608fd7333f511aef88508ac784dac2ca",
+          "size": 270
+        },
+        {
+          "path": "starter/en/who-the-workers-are.md",
+          "sha256": "a123ccd97b2c5c2b7ae43568e03957efe4c07e38579bc7d81e68bafc2c6935fb",
+          "size": 283
+        },
+        {
+          "path": "starter/en/work-done.md",
+          "sha256": "25572fb2cb056735c81c2a7bff8aed0df5296ae39a4bc009680c7479b3d94160",
+          "size": 352
+        },
+        {
+          "path": "starter/en/workers.md",
+          "sha256": "8a472956dec70b4b807cb7ef354d8734a7515dcb2fba1918e9566eb60b236e80",
+          "size": 486
+        },
+        {
+          "path": "starter/en/working-conditions-and-benefits.md",
+          "sha256": "00e9c7a0aa001da42c834749ea3ccbf33fdbf0cf6242d721ae7bc269cba942b2",
+          "size": 510
+        },
+        {
+          "path": "starter/es/activities-during-the-internship.md",
+          "sha256": "27b2213b67257f160374969d058848525b4647b71c50adc8017031c30402db87",
+          "size": 522
+        },
+        {
+          "path": "starter/es/adapting-and-an-opinion.md",
+          "sha256": "d5a3de90b65d2b196f81bd04f1f5e9e8626e401246bb7472813b64f1e7d9f2a1",
+          "size": 299
+        },
+        {
+          "path": "starter/es/compared-with-the-country.md",
+          "sha256": "86dcf05204a9deca2c9dd5ffdb0f96cf72a87d31c6ae450a6d6aca1c73c51bb6",
+          "size": 321
+        },
+        {
+          "path": "starter/es/conclusions-analysis-and-suggestions.md",
+          "sha256": "c0bf5b7af9d7bf102b408631802c8b4f71773ac4a4c4667355f584e076ecd16b",
+          "size": 518
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "80b7893aa198094727bd94759fb0b558ed09ca16348e172d3939a4db4dc0583f",
+          "size": 127
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "93f1f12db6ea58128cf79d0b73735afc2448211eabf51998ba61d6198afde8c3",
+          "size": 596
+        },
+        {
+          "path": "starter/es/main-lessons.md",
+          "sha256": "9b8a21bb0b764649e2591cb3f5db26177746a4e7caf93f7c6548416d12378d56",
+          "size": 290
+        },
+        {
+          "path": "starter/es/managers-and-workers.md",
+          "sha256": "99f500643e41a41106b87018da4b5ea95163a3d3edc624f6e16d570525d4bfd1",
+          "size": 517
+        },
+        {
+          "path": "starter/es/organization-chart-and-work-area.md",
+          "sha256": "481af4a77074ce0baa737502c510d13596322aa0c72742293dbb7f8f5e453b54",
+          "size": 313
+        },
+        {
+          "path": "starter/es/overview-ownership-and-location.md",
+          "sha256": "0c8491266777d92b7fb449470a39095311ce8650457570874d420f1faceee457",
+          "size": 310
+        },
+        {
+          "path": "starter/es/pay-incentives-and-training.md",
+          "sha256": "2f897fed4495ed8009cbd45d5e1fab68cbaf913a7cfcd8c5397fb4c7deb6c931",
+          "size": 308
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "e059ab40c060635413457dbc8ceb75165caefbbb8d82669fe50b5c460f438808",
+          "size": 256
+        },
+        {
+          "path": "starter/es/relationship-with-the-workers.md",
+          "sha256": "22ffbe8ce9e5fb4bcf3558d87c2b2e3a6428eb9ac9a53e7cb95b9720898ba60e",
+          "size": 296
+        },
+        {
+          "path": "starter/es/size-business-and-products.md",
+          "sha256": "b36f97396bb0b17ec31d65a1b48cec69736b8e39ddd6633ebc9eff2ed0649df5",
+          "size": 296
+        },
+        {
+          "path": "starter/es/suggestions.md",
+          "sha256": "8c210157b2437d716bbbd40fcf999e49f9243f9b2d01ab63a3cf582de26d26c6",
+          "size": 287
+        },
+        {
+          "path": "starter/es/the-company-and-its-structure.md",
+          "sha256": "8b559ac74f28a9f1d4404968948ac32d9d848dc36bcb238814d72a1cf53e915e",
+          "size": 528
+        },
+        {
+          "path": "starter/es/unions.md",
+          "sha256": "465265e887ae8de7691f79e7999c3ad9e2c802fef2e295eb9fd0bb4b9259297b",
+          "size": 288
+        },
+        {
+          "path": "starter/es/who-the-workers-are.md",
+          "sha256": "5a3a85193dc281d623c76a974a28ae493f20c6c739e1819443d52944359c596d",
+          "size": 298
+        },
+        {
+          "path": "starter/es/work-done.md",
+          "sha256": "43e317d16a845ccbd96dbe51c974da24cf9f7e11da0dcb93eb64f5be93bf08a1",
+          "size": 358
+        },
+        {
+          "path": "starter/es/workers.md",
+          "sha256": "6236edd7e97825214b130db3d4afad9a680c31ca56203dbcf9c950bc60d2f82e",
+          "size": 493
+        },
+        {
+          "path": "starter/es/working-conditions-and-benefits.md",
+          "sha256": "49f6c3fe64cc015f8faa07b471f0d4935bf09332760635bd32518f966d31bead",
+          "size": 524
+        },
+        {
+          "path": "typst/internship.typ",
+          "sha256": "ebc35417865afd2c6c8068580596a5842951bf474df907c973f9c299c4740880",
+          "size": 5046
+        },
+        {
+          "path": "typst/logo.svg",
+          "sha256": "502b9313ab99bf8b748efe93d81a5d9c7e929daefce6d856ccfa08f3a093e1ec",
+          "size": 131295
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "34a126ac43bdf9637e1460f5a514f5c65d1b7e0ee3a37dc023c7c375048aaf7f",
+          "size": 131
+        }
+      ]
     },
     {
       "id": "uc-internship-2",
@@ -356,7 +1657,234 @@
       "path": "templates/uc-internship-2",
       "preview": "templates/uc-internship-2/preview.svg",
       "sha256": "d3b0a44496abaf6ea875bb828c6eaa75d665ff5811154272fe15cae2b1d58172",
-      "size": 624148
+      "size": 624148,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "2a7117c2c26a453be8bc38f51a9202c7b271a5f35658c639f05013afc6832056",
+          "size": 2521
+        },
+        {
+          "path": "package.toml",
+          "sha256": "70231db08be2436517546eb3e8a9b25cbbb5b8b0d0623c5646b87324661e7cd6",
+          "size": 3836
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "a12602520e6f7ef43eed34d4761b26d011a65990fad6ddd69a3c5fd9a71cbee4",
+          "size": 235960
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "8162dd1851c5fafa17abeaab5adce901ff5979ad2be6c107265efe847e61343c",
+          "size": 233452
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "c98cfa6a47b2bd8f0e311ad06babfc4d9335567e901b81b06befa4e2a4b93a44",
+          "size": 429
+        },
+        {
+          "path": "starter/en/appendix.md",
+          "sha256": "e013b69c33126d4f2e0fa32b2be2c96941a3be579b1f2fed05c30315b18f3da4",
+          "size": 60
+        },
+        {
+          "path": "starter/en/approach-and-rationale.md",
+          "sha256": "98c37c71a09ee1cfb874a49cf9d9714ad246ee555661832cfab3883a7e41d72e",
+          "size": 286
+        },
+        {
+          "path": "starter/en/background-and-causes-of-the-problem.md",
+          "sha256": "c89aa337a076304237f4b5bf541ddc5e67dcd3d72698f7b0aa633cba89141016",
+          "size": 300
+        },
+        {
+          "path": "starter/en/context.md",
+          "sha256": "4cbff2e97a6c5be8258d3cd9c2113ef586ceaa734f1403e178fd334a404a2a89",
+          "size": 271
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "b91ac97dead5f90ac5f000511ee73b19b17cbcaa233736297a51f07c8eff9953",
+          "size": 154
+        },
+        {
+          "path": "starter/en/evaluation-and-conclusions.md",
+          "sha256": "340d55c7c390fb54abfa5703624c934d4598309ee6a4186f837f8ab67d703131",
+          "size": 290
+        },
+        {
+          "path": "starter/en/goals-met-and-impact.md",
+          "sha256": "bdc7deacef021e458a3f2b590595985b12979f71a04946267aec2cd71c306f39",
+          "size": 284
+        },
+        {
+          "path": "starter/en/methodology-and-tools.md",
+          "sha256": "5320e01281415e5b8d0db6c031952e38b530d810cb861c506493464c3888f66f",
+          "size": 325
+        },
+        {
+          "path": "starter/en/personal-assessment.md",
+          "sha256": "a4287900ca5c52c502a5ed527104f2cd59aa7cc5f3f1e07d99bdf40fa3cba6f1",
+          "size": 498
+        },
+        {
+          "path": "starter/en/professional-growth.md",
+          "sha256": "5b12f91bf4272b6a29472c53ecaf4824cd77d412bd76525c400d86714fb20b87",
+          "size": 283
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "db5e5e0e438606e3911a32ab6c784867d5919f472d4c45f961ab63639f086fc9",
+          "size": 292
+        },
+        {
+          "path": "starter/en/results-and-analysis.md",
+          "sha256": "e4d2516b701a53afde44b86aec94eeadb32c31180a893dffb9a28fdc087d568d",
+          "size": 388
+        },
+        {
+          "path": "starter/en/technical-report.md",
+          "sha256": "eceaf4252fe0568058e72950b6886f40200fe5dd94cd118fbca98f5127b51158",
+          "size": 559
+        },
+        {
+          "path": "starter/en/the-company-s-goal.md",
+          "sha256": "1132f27a1f44bd72f479e35d4591f301b890b4f02ffc785ecb5ddea1ebbdf1e7",
+          "size": 282
+        },
+        {
+          "path": "starter/en/the-project-and-activities.md",
+          "sha256": "02e4e77706b5ed248d03e8ee1137c5a0c6cae10a03d9af53898858ed75951ea6",
+          "size": 290
+        },
+        {
+          "path": "starter/en/the-workplace.md",
+          "sha256": "e88307b064ae99757776c17b40a6cb784cf851abeac379bde74b3689c2397515",
+          "size": 277
+        },
+        {
+          "path": "starter/en/what-the-school-taught.md",
+          "sha256": "5fef745f240f40aa4601c93ef685faa1eeeb55fc43f638897f9acf55596bef35",
+          "size": 286
+        },
+        {
+          "path": "starter/en/why-these-choices.md",
+          "sha256": "a84cfda10ff7618acf8f0b12616c495df1abf928e7e5c65e6690ec9945f43c61",
+          "size": 281
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "c98cfa6a47b2bd8f0e311ad06babfc4d9335567e901b81b06befa4e2a4b93a44",
+          "size": 429
+        },
+        {
+          "path": "starter/es/appendix.md",
+          "sha256": "b85d8b359b5d200064645cfc405cba420f69411be810ee1e4188ae431b76e880",
+          "size": 74
+        },
+        {
+          "path": "starter/es/approach-and-rationale.md",
+          "sha256": "cee269122af9ad6eb81e96e544f6d30016d95e00c8060af1614719d6bb825200",
+          "size": 294
+        },
+        {
+          "path": "starter/es/background-and-causes-of-the-problem.md",
+          "sha256": "ec87da9f17bb5f763c9457f3532c568a5f5ff121d1cca758bc853cbaf2dad1fa",
+          "size": 300
+        },
+        {
+          "path": "starter/es/context.md",
+          "sha256": "65a378e73194bdd5591a88136907fda1c4a7b8d96eb422d60c2ef9bae756d077",
+          "size": 302
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "b91ac97dead5f90ac5f000511ee73b19b17cbcaa233736297a51f07c8eff9953",
+          "size": 154
+        },
+        {
+          "path": "starter/es/evaluation-and-conclusions.md",
+          "sha256": "69b9915296a864c1049c79450a8a5c6389d072286180f4b904cf6908cb3fbde8",
+          "size": 292
+        },
+        {
+          "path": "starter/es/goals-met-and-impact.md",
+          "sha256": "e005fc1c902cf9ea859bf7c7e9479529821fdd23e1fa54116e3cb38c3f1d9080",
+          "size": 301
+        },
+        {
+          "path": "starter/es/methodology-and-tools.md",
+          "sha256": "f904fd7ab89827c031d55d40b63dd4929c41ee95daf6a3f68e1d01110eb5438b",
+          "size": 339
+        },
+        {
+          "path": "starter/es/personal-assessment.md",
+          "sha256": "46c4443aa726d2baad17bf7c6ad9c356ca94ad4a034d5aa4f6e45096755345ae",
+          "size": 501
+        },
+        {
+          "path": "starter/es/professional-growth.md",
+          "sha256": "6fb7e72962a00021b8f07830dfc6105f559253e4bff46ce72711a407cd846607",
+          "size": 298
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "db5e5e0e438606e3911a32ab6c784867d5919f472d4c45f961ab63639f086fc9",
+          "size": 292
+        },
+        {
+          "path": "starter/es/results-and-analysis.md",
+          "sha256": "f41973c8f4a5aba4c6959afa1ab00817cea64923a854d3294cd3f88f69eeedd8",
+          "size": 410
+        },
+        {
+          "path": "starter/es/technical-report.md",
+          "sha256": "afe3f703528c595c3e3d0d69bb52fa4e8eb429a73f49a4609982ac3012d6074a",
+          "size": 568
+        },
+        {
+          "path": "starter/es/the-company-s-goal.md",
+          "sha256": "e7d423b345183857e3053c6dfd8941596231d5f195382779eecfee3491af13c8",
+          "size": 299
+        },
+        {
+          "path": "starter/es/the-project-and-activities.md",
+          "sha256": "3c9f3cce81967b93d0be83576a4a4bcb546a7c5c4466374ccb5b95738ef52c15",
+          "size": 316
+        },
+        {
+          "path": "starter/es/the-workplace.md",
+          "sha256": "d19de61d2acac08b1999ee47e926cf354dd51651b4d849510cb99802e9c436dd",
+          "size": 307
+        },
+        {
+          "path": "starter/es/what-the-school-taught.md",
+          "sha256": "523069a53944fc910c20fa9a1217b755467c1b78dd12fd0ceeb7a86281ee0468",
+          "size": 300
+        },
+        {
+          "path": "starter/es/why-these-choices.md",
+          "sha256": "46edf98b589a9ad6983fca9afebcd6e87021c07d8c3b75a6e326d12bdb198a1d",
+          "size": 294
+        },
+        {
+          "path": "typst/internship.typ",
+          "sha256": "ebc35417865afd2c6c8068580596a5842951bf474df907c973f9c299c4740880",
+          "size": 5046
+        },
+        {
+          "path": "typst/logo.svg",
+          "sha256": "502b9313ab99bf8b748efe93d81a5d9c7e929daefce6d856ccfa08f3a093e1ec",
+          "size": 131295
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "81942ec8adb899bd4d895a9c9b1b1c901ae7e54b523d3e92d9870f1a4f11feff",
+          "size": 133
+        }
+      ]
     },
     {
       "id": "uc-degree-work",
@@ -393,7 +1921,239 @@
       "path": "templates/uc-degree-work",
       "preview": "templates/uc-degree-work/preview.svg",
       "sha256": "506d0d9fffca05f8c22b2d90e13777cee739ee14c0c0350756ad9fd1cb572cdd",
-      "size": 673303
+      "size": 673303,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "2a7117c2c26a453be8bc38f51a9202c7b271a5f35658c639f05013afc6832056",
+          "size": 2521
+        },
+        {
+          "path": "package.toml",
+          "sha256": "a29aa3c1ec5b2454dffc19ea96f9cf5dd05315d8bb89af707980b4d4aa1f175f",
+          "size": 4391
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "65b1f697faf909ab9ffbf6fd4ab4cf5b38ddca0438ebca99190f695f7b1d8a32",
+          "size": 257322
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "30f174d750c9b4b13457a4ea59bb7f271b00e714e4fade3c97c4eddbb84b856b",
+          "size": 257411
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "1f70d67e1ced2014181f6da04c7bbcf69d1a8f378105c4cacb28674f41c145cc",
+          "size": 401
+        },
+        {
+          "path": "starter/en/acknowledgments.md",
+          "sha256": "53cded8e59bc2c69e94ffe8fec645c64400a6ef38000700672379c98589c3aa9",
+          "size": 309
+        },
+        {
+          "path": "starter/en/appendix.md",
+          "sha256": "e013b69c33126d4f2e0fa32b2be2c96941a3be579b1f2fed05c30315b18f3da4",
+          "size": 60
+        },
+        {
+          "path": "starter/en/competencies-shown.md",
+          "sha256": "ac4d1d0c80b49f344ba631d455daf8ed2ceb231b0525af62357280230253a7c1",
+          "size": 497
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "7ecb7a205b656a5e7c66a6849c496b59fb781522d7ef774071def286028066b1",
+          "size": 490
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "0b7b9dcad6eb983df70af3382cd05ed4309b0f08c5e45816bd49ad3fd92eaed2",
+          "size": 364
+        },
+        {
+          "path": "starter/en/dedication.md",
+          "sha256": "eeb7560ed5e8386244f431c6dcea4f80c23e07c2bc0ef80a17e3aa8776811813",
+          "size": 47
+        },
+        {
+          "path": "starter/en/finance-reporting-dashboard.md",
+          "sha256": "118082f9eb620a21f0d49a06bfecd5a957e1e3c11c6ca6b938332ebd449270c6",
+          "size": 291
+        },
+        {
+          "path": "starter/en/glossary.md",
+          "sha256": "2901bdfb28c7b83d9c5463452876364df6c6cc3fad3b9d166e046c9fb4c5636f",
+          "size": 79
+        },
+        {
+          "path": "starter/en/graduate-competencies.md",
+          "sha256": "1538bae78540041ffbb8df067709f08e8c632e60050b6d94855211336a8e17f0",
+          "size": 285
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "24fbc1d52c42a4dcc7d21fba717900613e6d0adf364001b2bb08b38e8310a6f3",
+          "size": 491
+        },
+        {
+          "path": "starter/en/methodology.md",
+          "sha256": "baf4f718286355793c8358db00f73c468a8587f53046d30aed7c9b252fdde8ca",
+          "size": 294
+        },
+        {
+          "path": "starter/en/project-goals.md",
+          "sha256": "3f951cfa1d73edc6654ff893fab0c2c3596f21b68e013961545d7e9c0e2f9c33",
+          "size": 366
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "b0efb8f7058d43b8cedab6d954b03aa6476e202706c4ea8e6abffbf08bfc8590",
+          "size": 478
+        },
+        {
+          "path": "starter/en/results.md",
+          "sha256": "4919ce38e84ba359cf4668944c107146fdd1246838df097a687b74b3f730890c",
+          "size": 368
+        },
+        {
+          "path": "starter/en/resumen.md",
+          "sha256": "b82797c44972dc71164cc934a10e6bd2a45eccb52e5d7377fe87d5860f97eb63",
+          "size": 417
+        },
+        {
+          "path": "starter/en/technical-development.md",
+          "sha256": "55ddd8514b08f2d476873eb9eb8419ef23ee0485e4b299c5ad0e2c623afc18b6",
+          "size": 286
+        },
+        {
+          "path": "starter/en/the-company.md",
+          "sha256": "6ab17453d6ab4d1cf12e309d3728764838c2effba6098bda7f9d6c08fe2d3f4e",
+          "size": 275
+        },
+        {
+          "path": "starter/en/the-student-s-role.md",
+          "sha256": "7100e54af976401185abac15151b0947e6276fdb6a439cd1356c2c73cef76ad8",
+          "size": 282
+        },
+        {
+          "path": "starter/en/work-done-by-the-student.md",
+          "sha256": "8637737c90d4f4af11caf8ab2d73cd3a3903ebdfe852deb563a8de4c59eab5c2",
+          "size": 503
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "b82797c44972dc71164cc934a10e6bd2a45eccb52e5d7377fe87d5860f97eb63",
+          "size": 417
+        },
+        {
+          "path": "starter/es/acknowledgments.md",
+          "sha256": "57bc33f36f4dc0388b1bb4a9ee5ea8596e907b7cb72adad9b4af94b63064358a",
+          "size": 329
+        },
+        {
+          "path": "starter/es/appendix.md",
+          "sha256": "b85d8b359b5d200064645cfc405cba420f69411be810ee1e4188ae431b76e880",
+          "size": 74
+        },
+        {
+          "path": "starter/es/competencies-shown.md",
+          "sha256": "7ff4513e582e1e56b6c51cd4e719fddcf8336622dff4c9369afe1b196f8fc56f",
+          "size": 505
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "3a2b1e0bd69b2a680312fe8ba964d06b0f75b1a5a0f8339bb81e86e89a98e04a",
+          "size": 493
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "4a21debab8a058c4c92eb183931ea7e1b65acfde2f49649dc8570f63d79ac5db",
+          "size": 377
+        },
+        {
+          "path": "starter/es/dedication.md",
+          "sha256": "72dd89d4a89a912bde2208ec1e338b0578708fbb48f6b153dec4dc7cc7bf987e",
+          "size": 42
+        },
+        {
+          "path": "starter/es/finance-reporting-dashboard.md",
+          "sha256": "e0595e21097ccab18dae3815f346b83488ca2017aa920bb0e223d7090c5922bc",
+          "size": 298
+        },
+        {
+          "path": "starter/es/glossary.md",
+          "sha256": "8d8567e14db7dcc2577dca699cf37dd322c8936d4caac17fd8fa71d6fdb70b5e",
+          "size": 100
+        },
+        {
+          "path": "starter/es/graduate-competencies.md",
+          "sha256": "3d4acb9243c88b8dea2a4bbb8027a78d986e294c8dbea22314a72cdd5793605c",
+          "size": 288
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "fb0632fa14dff9d8c977e020d040dbe89a7634a5c708316ae1cb8c674340b46b",
+          "size": 494
+        },
+        {
+          "path": "starter/es/methodology.md",
+          "sha256": "0573e654c4b0d8bbbb0c2770cdd6e8f84c07f3ecd32a895a7336804f2f7263d0",
+          "size": 305
+        },
+        {
+          "path": "starter/es/project-goals.md",
+          "sha256": "e0b710399e5879164cf0d6b6997c4740c513517ab7a66802ae618e7dcc564044",
+          "size": 395
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "b0efb8f7058d43b8cedab6d954b03aa6476e202706c4ea8e6abffbf08bfc8590",
+          "size": 478
+        },
+        {
+          "path": "starter/es/results.md",
+          "sha256": "1277a3018a52ea4baa428625f30a0dc3c53ac35e1aeb5cd8bd4aee0c05d80830",
+          "size": 381
+        },
+        {
+          "path": "starter/es/resumen.md",
+          "sha256": "1f70d67e1ced2014181f6da04c7bbcf69d1a8f378105c4cacb28674f41c145cc",
+          "size": 401
+        },
+        {
+          "path": "starter/es/technical-development.md",
+          "sha256": "e2c546f86c941df50e431780d9cec88d6304e7468d06c1f35738f07d4cb67de6",
+          "size": 297
+        },
+        {
+          "path": "starter/es/the-company.md",
+          "sha256": "855cccf9bc63e2f07c536f8d9b2cdd15021d03066bda7e5fc1cfde1b0a6e65c7",
+          "size": 292
+        },
+        {
+          "path": "starter/es/the-student-s-role.md",
+          "sha256": "cbda6968a04c475d357d2ddc58c4745c9f2b55cddfb364340c36d1a9c74eee75",
+          "size": 284
+        },
+        {
+          "path": "starter/es/work-done-by-the-student.md",
+          "sha256": "7123c152927fb580fb71743717efcd9e8a6880eed11d2389aebce0de73489939",
+          "size": 516
+        },
+        {
+          "path": "typst/logo.svg",
+          "sha256": "502b9313ab99bf8b748efe93d81a5d9c7e929daefce6d856ccfa08f3a093e1ec",
+          "size": 131295
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "8c2a2b39d7f5a202872c70b8e295488cc5d983dc64400442f8933a660800acf2",
+          "size": 7014
+        }
+      ]
     },
     {
       "id": "puc-thesis",
@@ -430,7 +2190,199 @@
       "path": "templates/puc-thesis",
       "preview": "templates/puc-thesis/preview.svg",
       "sha256": "a601d918b06853d3aebc701e59245ec460ff455cb4824fc47387b1e198ebe105",
-      "size": 741826
+      "size": 741826,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "d0712889297be438d690895b4c44111912d82105e85e1dd3bee7b4572ce4b9ce",
+          "size": 8474
+        },
+        {
+          "path": "package.toml",
+          "sha256": "a8ed3df37f39ed20671fd0e19c7020b8309708a934b1e64377dbeba63f67e819",
+          "size": 3493
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "9d56728e75a715fa39804ac7fc4e4b298a4bf5beca35d65e52d2462a33e68840",
+          "size": 285397
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "2ee9491c26bbc0827d6838a9c92932ebde8f281dad1cc5509942c77379292035",
+          "size": 287473
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "41c84366c1c1002caae1c13a175d4909ab336cd05ddf13112b73ebd848bbbb79",
+          "size": 403
+        },
+        {
+          "path": "starter/en/acknowledgments.md",
+          "sha256": "5d0806855b3cca429d967c8b5d2bbb2174493ea278d25015ea1eda126b292a3b",
+          "size": 293
+        },
+        {
+          "path": "starter/en/appendix.md",
+          "sha256": "e013b69c33126d4f2e0fa32b2be2c96941a3be579b1f2fed05c30315b18f3da4",
+          "size": 60
+        },
+        {
+          "path": "starter/en/background.md",
+          "sha256": "c1e80b7a10518375c9a5d8acad32e68a61522750eccccba754ca54c3996f39e2",
+          "size": 489
+        },
+        {
+          "path": "starter/en/complex-survey-designs.md",
+          "sha256": "d4287d4d638868ed8c06a057638a88c02d759d85730b480ffaef5e0ddb04766c",
+          "size": 286
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "7ecb7a205b656a5e7c66a6849c496b59fb781522d7ef774071def286028066b1",
+          "size": 490
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "adcc84cc9bd398ed12068121657e632fd6d54451bfff66237895e181f6e0a0df",
+          "size": 327
+        },
+        {
+          "path": "starter/en/dedication.md",
+          "sha256": "cc8623e06f14d7f0e7e0c04869ad9169e00290f340ecfe7469649c3b23f2e7c1",
+          "size": 15
+        },
+        {
+          "path": "starter/en/glossary.md",
+          "sha256": "c82c797a5f7ffc91083b794930abf7c96e67406be9bc39d25c7bd0b97a053f0d",
+          "size": 28
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "4bcc32d4b8829141786866e4923c881970e6cfeb759bd39aae96ff300a8453b0",
+          "size": 551
+        },
+        {
+          "path": "starter/en/methodology.md",
+          "sha256": "e305b62ec86ca6d2d47d4b7fbe826fca406dde7823dad96a86eab92318ce1ab6",
+          "size": 519
+        },
+        {
+          "path": "starter/en/proofs.md",
+          "sha256": "b253258d70331ebdcc825876eef269e6d96cab664fedb1d24374de2f80a942dd",
+          "size": 270
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "defe001335fcbfb36450f626dc377aa224667db212b23f309cc93c9c07ec9427",
+          "size": 563
+        },
+        {
+          "path": "starter/en/results.md",
+          "sha256": "65e5fe7d8502292c070b2614a63b91978c7e4a7cf0852b5aa4a57a2cf442d228",
+          "size": 603
+        },
+        {
+          "path": "starter/en/resumen.md",
+          "sha256": "2f0bb99f8f2d48b4e6a82fc9c31146566c5f8f4f743cb3907871b44a6793e0f0",
+          "size": 38
+        },
+        {
+          "path": "starter/en/robust-estimators.md",
+          "sha256": "5396cc797fa886d012060fc4e3bedb580fb62bea622f0ab819e48ba5a2220d20",
+          "size": 281
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "88f51fb7baffa0f499e78d55d8eb168df111681f5dc1ea4eaa8102c04000c060",
+          "size": 429
+        },
+        {
+          "path": "starter/es/acknowledgments.md",
+          "sha256": "06e8f96cfa5d4318e6702463dfebf3ed0966a7c9816d2930766c889337548cfd",
+          "size": 306
+        },
+        {
+          "path": "starter/es/appendix.md",
+          "sha256": "b85d8b359b5d200064645cfc405cba420f69411be810ee1e4188ae431b76e880",
+          "size": 74
+        },
+        {
+          "path": "starter/es/background.md",
+          "sha256": "978a63bc4db437fe4eac8e3c998fbbdefde57d1b2eb3d7bfa3b1b0865b978f39",
+          "size": 495
+        },
+        {
+          "path": "starter/es/complex-survey-designs.md",
+          "sha256": "f63cd8646775931fecf47f154120f3e9cc357f4f6ad6d9f20a07c3c987276c76",
+          "size": 296
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "3a2b1e0bd69b2a680312fe8ba964d06b0f75b1a5a0f8339bb81e86e89a98e04a",
+          "size": 493
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "1dda02788df5967a92dffd90fae08ba9ee509412c704113aeafdf9e9c4172c4c",
+          "size": 336
+        },
+        {
+          "path": "starter/es/dedication.md",
+          "sha256": "22c670b6f5f8787288de691f99068ccb3b80fb3ccd62018a5a3bc4c6879f3237",
+          "size": 14
+        },
+        {
+          "path": "starter/es/glossary.md",
+          "sha256": "cbfa07f4bef60988eb3b22660939556b5ac55865674065dd748f1c03aed26585",
+          "size": 32
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "38ae56deeb20f9df02f05c3776672fd2c3702d77921b32a109995e0c655f4e92",
+          "size": 562
+        },
+        {
+          "path": "starter/es/methodology.md",
+          "sha256": "9d0876540efe6cdeb5658c09697b1f17d4ba7ca87749254636482586799a5d08",
+          "size": 530
+        },
+        {
+          "path": "starter/es/proofs.md",
+          "sha256": "99baf4bfe71501b204edfe8e32558084922ebabd5811648c276509fb79531fa4",
+          "size": 280
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "defe001335fcbfb36450f626dc377aa224667db212b23f309cc93c9c07ec9427",
+          "size": 563
+        },
+        {
+          "path": "starter/es/results.md",
+          "sha256": "2e55ae4312e2a13b40becdeccd72382aace50802d4d840dafdaa8be8cce9fbd6",
+          "size": 609
+        },
+        {
+          "path": "starter/es/resumen.md",
+          "sha256": "d1d007f45d2828f8f7472f17e4a1a11cb97f69984d7c228f451a9f85b6e27400",
+          "size": 36
+        },
+        {
+          "path": "starter/es/robust-estimators.md",
+          "sha256": "f3fe848bca3412580fb9e054a6f50b11e0595dc9477034c6ade762f19f35613b",
+          "size": 286
+        },
+        {
+          "path": "typst/logo.svg",
+          "sha256": "becc22955c5875748d1bea952bf4c5fe89fe1f2aa820ae689171556eaffee396",
+          "size": 139467
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "4df41f561584ababe85e4ee48ef5fac9fad480796a8d18e736cd4bdbcf440c9c",
+          "size": 6965
+        }
+      ]
     },
     {
       "id": "usm-thesis",
@@ -468,7 +2420,229 @@
       "path": "templates/usm-thesis",
       "preview": "templates/usm-thesis/preview.svg",
       "sha256": "09747a93a79912f24ea8edcbdf05d5f846b638b615c45b0acdb1bbc3eb1de2e9",
-      "size": 897058
+      "size": 897058,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "a322f0b5bacb4326fca526279aed7fb0d6cf46611446d395f3375b806c5aa540",
+          "size": 2489
+        },
+        {
+          "path": "package.toml",
+          "sha256": "d995920a5317a90c66f795542c718a5b3c1916bcd266261c3a0ac89209aa84d6",
+          "size": 4309
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "7f48aaba1b75e7c1ec705eeba20e2d3c2f013600fe05560076682c10601997fb",
+          "size": 348596
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "46931a6530a5819cddee679c611e1a71c2d30034c3b7891392de456a9868b9eb",
+          "size": 342100
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "61509d38ff7b80cda57d7877723d6f360189892a3f3fd2c2b670fa8df28c97dc",
+          "size": 379
+        },
+        {
+          "path": "starter/en/acknowledgments.md",
+          "sha256": "f5b009511859644d1437fe00c3b4b3ac58445d3f736d4e6c81ff076bec6b8383",
+          "size": 307
+        },
+        {
+          "path": "starter/en/appendix.md",
+          "sha256": "e013b69c33126d4f2e0fa32b2be2c96941a3be579b1f2fed05c30315b18f3da4",
+          "size": 60
+        },
+        {
+          "path": "starter/en/architecture.md",
+          "sha256": "5931e47e36f11c0a1f98409715544e07f2b97468255bbf2e5438a24eaf78a078",
+          "size": 276
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "7ecb7a205b656a5e7c66a6849c496b59fb781522d7ef774071def286028066b1",
+          "size": 490
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "d770ed1ad3f7114e435ce52f018ae75833d56904f547c77784c9afb813bcc616",
+          "size": 402
+        },
+        {
+          "path": "starter/en/dedication.md",
+          "sha256": "86c9a847dd2f7d707ed120fdcbfd88a66e5e2fb112f890f1be15c07f80427c90",
+          "size": 20
+        },
+        {
+          "path": "starter/en/future-work.md",
+          "sha256": "8d2232354ae6a5ef2356d89b5d4742430769432ff91be30ee12303c380e4bafd",
+          "size": 275
+        },
+        {
+          "path": "starter/en/glossary.md",
+          "sha256": "6a08be0f175a4b96cef506ba18003c5db11a171cc0625a3338a5c1c1dac64a2e",
+          "size": 110
+        },
+        {
+          "path": "starter/en/goals.md",
+          "sha256": "5696e943265611164cad490ab79bc0a0e5d9297f960fc064c35e80566923aa30",
+          "size": 269
+        },
+        {
+          "path": "starter/en/implementation.md",
+          "sha256": "7baa9a14e1cc2ed1f01c9e2006d74bea5ee00ba4ec6a263b2490c89e1eabdf34",
+          "size": 278
+        },
+        {
+          "path": "starter/en/installation-guide.md",
+          "sha256": "dd24384180809fbeb6aea88a6e8bf2d1816446f2fe2aa37ac61d38ec2c2310e5",
+          "size": 282
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "24fbc1d52c42a4dcc7d21fba717900613e6d0adf364001b2bb08b38e8310a6f3",
+          "size": 491
+        },
+        {
+          "path": "starter/en/problem-statement.md",
+          "sha256": "9f78dcd8e68c820bc5bddb7d83ad9d98e2f660fc04d1696f20464d987b4e45ac",
+          "size": 530
+        },
+        {
+          "path": "starter/en/proposed-solution.md",
+          "sha256": "47ad8e14c278068ee0ea22d171bfae4842c78f2dc8bb0a35022fd34e2b58465b",
+          "size": 496
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "b6f7766e5bce3e515ea1811e8ef1190867fea75d1a9ad4465cc675c66d572697",
+          "size": 692
+        },
+        {
+          "path": "starter/en/resumen.md",
+          "sha256": "60c9181fff1ef3afa77ee36157b514c810cd2dce4c0d41e4d3060fa75b90c886",
+          "size": 483
+        },
+        {
+          "path": "starter/en/state-of-the-art.md",
+          "sha256": "ec31eaf7cc37ec96a94846c5933b89e43c135aa711c22db7b7d7968dba0acbd6",
+          "size": 520
+        },
+        {
+          "path": "starter/en/validation.md",
+          "sha256": "4360b096a799b971d9b4e5420b17b1a77af97b8ca5d355311d336b9bda56cf1d",
+          "size": 599
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "5771bf8baea3f3340aa72ca497217f9bc6789a882d41a951e4caac5c8090a6b2",
+          "size": 396
+        },
+        {
+          "path": "starter/es/acknowledgments.md",
+          "sha256": "9d1ff1b9ba69013f3dd3ab2983cbe0eb32e83234ef00f243856b3069e4afc674",
+          "size": 316
+        },
+        {
+          "path": "starter/es/appendix.md",
+          "sha256": "b85d8b359b5d200064645cfc405cba420f69411be810ee1e4188ae431b76e880",
+          "size": 74
+        },
+        {
+          "path": "starter/es/architecture.md",
+          "sha256": "8afda35c12693431187803e7ea4b44185d1a32cca5a747b5ef72995d3ce7fdae",
+          "size": 278
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "3a2b1e0bd69b2a680312fe8ba964d06b0f75b1a5a0f8339bb81e86e89a98e04a",
+          "size": 493
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "2488e1d0e183d55a28fc2d39d48168b673345b5f72f0ef8ec586fdca5331dd27",
+          "size": 422
+        },
+        {
+          "path": "starter/es/dedication.md",
+          "sha256": "0e3daa1abc9a943810a8e936685c4c5742ed8bcc7a706bfa4d8464be7126c0da",
+          "size": 17
+        },
+        {
+          "path": "starter/es/future-work.md",
+          "sha256": "63f3d66bd685384f032749b5c7be18c5cdeecffed0d5c4fe877967d71515dfd4",
+          "size": 280
+        },
+        {
+          "path": "starter/es/glossary.md",
+          "sha256": "c7d01db7acf7cc5d25670577419f5c73738604c76da3d6ef9a944524bf44c621",
+          "size": 128
+        },
+        {
+          "path": "starter/es/goals.md",
+          "sha256": "0651081c38bb529b800a2af4ed6a5deee0817e1fe60a51d474f9aca77c23a0ec",
+          "size": 275
+        },
+        {
+          "path": "starter/es/implementation.md",
+          "sha256": "2abf01083c41a921c5c4fa137ed1588d9c9602635f4cf2b43898ed038732d663",
+          "size": 281
+        },
+        {
+          "path": "starter/es/installation-guide.md",
+          "sha256": "6f5947a20cf0f35175e33d171665251b4649a67195c679f2157b04df87eb9458",
+          "size": 288
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "fb0632fa14dff9d8c977e020d040dbe89a7634a5c708316ae1cb8c674340b46b",
+          "size": 494
+        },
+        {
+          "path": "starter/es/problem-statement.md",
+          "sha256": "0d152f1405d5984fa245e245928ea140af8837c52f2713b53bc43f7a8c54c205",
+          "size": 558
+        },
+        {
+          "path": "starter/es/proposed-solution.md",
+          "sha256": "d72bcb98929a6b44d1497642863872d360cd1c66cdb4a5ec61096d6f6981e8ba",
+          "size": 503
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "b6f7766e5bce3e515ea1811e8ef1190867fea75d1a9ad4465cc675c66d572697",
+          "size": 692
+        },
+        {
+          "path": "starter/es/resumen.md",
+          "sha256": "7942c8814fad7876377b157bed768ee6e30bfdbbf07c3ada1ffb1b6622194935",
+          "size": 456
+        },
+        {
+          "path": "starter/es/state-of-the-art.md",
+          "sha256": "40fed2a8e9c67276afcd80900f3a6d26140c3761f9b3c6e7484bc9940a87cd5b",
+          "size": 540
+        },
+        {
+          "path": "starter/es/validation.md",
+          "sha256": "3ecd656862a4161e6bbf72f2ba55f6d18e48806f6893b3861147c7d42a576639",
+          "size": 618
+        },
+        {
+          "path": "typst/logo.svg",
+          "sha256": "b42e66a1e9f89929afd6ed8512a7ecc6897f6f5bdd975543eefe19c9328278c8",
+          "size": 179474
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "9a69be3fee2f2cb1aeac26fd32cef55030dd1fc4f499df09b389bcf96e11d32a",
+          "size": 6022
+        }
+      ]
     },
     {
       "id": "pucv-report",
@@ -505,7 +2679,229 @@
       "path": "templates/pucv-report",
       "preview": "templates/pucv-report/preview.svg",
       "sha256": "32f687d0bd144b93f0d0f45859a11e46236b9fba1b907863c6d53a45b2720ca8",
-      "size": 392770
+      "size": 392770,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "25d73d8a813b596023f8c9d4f8225b00a0eb1cfb1e2997e23d363b2e161e438f",
+          "size": 1475
+        },
+        {
+          "path": "package.toml",
+          "sha256": "e9ada5c416a7ba6bfb555f3c269e8206884545af129021543f049b6e8bdda8f4",
+          "size": 4413
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "92bfb0358ab5ec645b31fc03a93cefd8590d4b67bb668dce6c9afda76f66fdc4",
+          "size": 151561
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "4efc0bbc0d00d46bbc005a64a596f9383cb128f6c8a9808f8bd9b2b90ea16836",
+          "size": 150623
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "f438515b999beb082706a8541715143a93d19a68b7b0284944a0d10c2cbd2908",
+          "size": 367
+        },
+        {
+          "path": "starter/en/appendix.md",
+          "sha256": "e013b69c33126d4f2e0fa32b2be2c96941a3be579b1f2fed05c30315b18f3da4",
+          "size": 60
+        },
+        {
+          "path": "starter/en/background.md",
+          "sha256": "99ea8da72aaf21755aca981ad1ecb6260b9b1472807c6ad4c6152c5440a7bb24",
+          "size": 523
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "7ecb7a205b656a5e7c66a6849c496b59fb781522d7ef774071def286028066b1",
+          "size": 490
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "fe1ea5f8d1ceabedf3f6fcdc39af932a33d60b14dbc923f04c95e7e452467411",
+          "size": 445
+        },
+        {
+          "path": "starter/en/dedication.md",
+          "sha256": "1dfce317a8f46a7b14691680ce7ff824c0aa40d8ad9acb3250d5eeb672650856",
+          "size": 59
+        },
+        {
+          "path": "starter/en/design.md",
+          "sha256": "7d1216e960871ee7e2f48cb359cae6887775c21b54e6ce703f021797cec5ab70",
+          "size": 270
+        },
+        {
+          "path": "starter/en/glossary.md",
+          "sha256": "7b2ec68806d7057c72f4b35c3fe6ee7fc5233c53753ff6551e3fa4350383f66a",
+          "size": 76
+        },
+        {
+          "path": "starter/en/goals.md",
+          "sha256": "e8593ada2118ff8f2ac6162894712f8b6bc6590ef55b34af055249245a52a3a3",
+          "size": 484
+        },
+        {
+          "path": "starter/en/implementation.md",
+          "sha256": "347808c8fa23c5d8fbf430b0990202cd1d16c4b6cf174a5083d6033fc20f9768",
+          "size": 319
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "24fbc1d52c42a4dcc7d21fba717900613e6d0adf364001b2bb08b38e8310a6f3",
+          "size": 491
+        },
+        {
+          "path": "starter/en/main-goal.md",
+          "sha256": "2d401d0126a83bcb30ee3b6cc3cf31ed2d7277251436eb1b0fa6bcca33b58281",
+          "size": 273
+        },
+        {
+          "path": "starter/en/project-development.md",
+          "sha256": "a2632c995a473f1b9c9cbe0715eaa4e8164f6b02b47a115f89afad039e100c26",
+          "size": 498
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "9f7dfe41aec478f4ee4dc3dfdd1daf6cf53fe24a39dac87976224e566a7aa712",
+          "size": 469
+        },
+        {
+          "path": "starter/en/requirements.md",
+          "sha256": "7256f2c1ac9b055e1c4a0cbcdbe7c4c6be791b0ee285c09b49c6a83601553c36",
+          "size": 276
+        },
+        {
+          "path": "starter/en/results.md",
+          "sha256": "f27841f200da3296b3c8c0beba5cffb0dd28f4da06ec1418f50989bb128c65d5",
+          "size": 592
+        },
+        {
+          "path": "starter/en/resumen.md",
+          "sha256": "21c5a08d092c9e5e94c4bb5e45f55dab3196e5273603bb9a659991ee2c280eab",
+          "size": 389
+        },
+        {
+          "path": "starter/en/specific-goals.md",
+          "sha256": "825be7a73c53901dc8c0ac660c6ef543ba2f08f8ca031b4d7a6b24da4013292c",
+          "size": 350
+        },
+        {
+          "path": "starter/en/user-guide.md",
+          "sha256": "bef88fd4975df84b45a3a219e2e842e552074f7237b2e445764cb35b774201bf",
+          "size": 274
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "21c5a08d092c9e5e94c4bb5e45f55dab3196e5273603bb9a659991ee2c280eab",
+          "size": 389
+        },
+        {
+          "path": "starter/es/appendix.md",
+          "sha256": "b85d8b359b5d200064645cfc405cba420f69411be810ee1e4188ae431b76e880",
+          "size": 74
+        },
+        {
+          "path": "starter/es/background.md",
+          "sha256": "e94ee0d8c068ea28686b6a715a8e3bdcfc02659048fa9205dde656b6325b6306",
+          "size": 525
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "3a2b1e0bd69b2a680312fe8ba964d06b0f75b1a5a0f8339bb81e86e89a98e04a",
+          "size": 493
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "bb073cf3fe21a5d712624f91ad28a6ca59c04341ee1ce42dc63d8829d5680ca9",
+          "size": 444
+        },
+        {
+          "path": "starter/es/dedication.md",
+          "sha256": "1001690e6a5a34ce01485e50c40212da91e11029569af529cb160f28baaf995a",
+          "size": 64
+        },
+        {
+          "path": "starter/es/design.md",
+          "sha256": "b71116a1dcfbae3d08d49a53e211ccf3268246e4119b9f7f1331be90e4614d85",
+          "size": 273
+        },
+        {
+          "path": "starter/es/glossary.md",
+          "sha256": "7e70c7614380e739a42f42467255b5a5940348c37e258f09e09d4e68f069695a",
+          "size": 91
+        },
+        {
+          "path": "starter/es/goals.md",
+          "sha256": "dcd03d579f8cb14e381bf0bf948636309dc3d8e32bac1e02dcc3f5eb78db50c2",
+          "size": 490
+        },
+        {
+          "path": "starter/es/implementation.md",
+          "sha256": "455af837a8f424e1ddae525aa1aa07b4a78befdffb9e990cf54b448448400c53",
+          "size": 323
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "fb0632fa14dff9d8c977e020d040dbe89a7634a5c708316ae1cb8c674340b46b",
+          "size": 494
+        },
+        {
+          "path": "starter/es/main-goal.md",
+          "sha256": "7cc34e4c91cd540bef83f003bffc0a594ef8b6613eb4e89457e6e6cf65f5b3ed",
+          "size": 282
+        },
+        {
+          "path": "starter/es/project-development.md",
+          "sha256": "1c7114b861dcda8082e2c87d7c2d4e01d50db2de2d56375a4677a21de55037f1",
+          "size": 504
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "9f7dfe41aec478f4ee4dc3dfdd1daf6cf53fe24a39dac87976224e566a7aa712",
+          "size": 469
+        },
+        {
+          "path": "starter/es/requirements.md",
+          "sha256": "b2eb1d729920348c058906c81dc776746938efda655020f204473938d9f7176c",
+          "size": 276
+        },
+        {
+          "path": "starter/es/results.md",
+          "sha256": "863ed00840b1baae7a52f3661ad8aa02a1fe58b05b7921684b0973221fdba0d2",
+          "size": 613
+        },
+        {
+          "path": "starter/es/resumen.md",
+          "sha256": "f438515b999beb082706a8541715143a93d19a68b7b0284944a0d10c2cbd2908",
+          "size": 367
+        },
+        {
+          "path": "starter/es/specific-goals.md",
+          "sha256": "910850534f16d600d594026469223e0304d6baa5c08370d96b594a03ff3e30f7",
+          "size": 364
+        },
+        {
+          "path": "starter/es/user-guide.md",
+          "sha256": "7f214f6a9f29ae242bf8c99666272775701fd79a3907d54b33b78b41a7840bf6",
+          "size": 283
+        },
+        {
+          "path": "typst/header.png",
+          "sha256": "579c44def12844456fd7a8ae0c512c1268d0d1a35b4ea6c7ebcf29031d41ff1b",
+          "size": 63946
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "0c54d4f40d22dcce80f16316894d18a0f4b152021dddb6e1900b5e84c6380592",
+          "size": 7229
+        }
+      ]
     },
     {
       "id": "uc-ipre",
@@ -544,7 +2940,134 @@
       "path": "templates/uc-ipre",
       "preview": "templates/uc-ipre/preview.svg",
       "sha256": "66537f9fd43420b31108e834db3d62b2bea1854d9315026d441ce23b8762a831",
-      "size": 565276
+      "size": 565276,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "2a7117c2c26a453be8bc38f51a9202c7b271a5f35658c639f05013afc6832056",
+          "size": 2521
+        },
+        {
+          "path": "package.toml",
+          "sha256": "406ed9a3a4cf03bf9d422c00ffff8443682eb2b8c2f3237cce36fa75a4cc6c04",
+          "size": 3526
+        },
+        {
+          "path": "preview.es.svg",
+          "sha256": "cf1a03f524c8d70b0fb9c1416174e3bf245442ebd05fe83807fe5073be65b43e",
+          "size": 264530
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "7dd7adc878e44c9bb82949ba187ee5a1a18aa73602ef4b0f0ce749d7303c6dd5",
+          "size": 280178
+        },
+        {
+          "path": "starter/en/abstract.md",
+          "sha256": "6c2cd0785a149145d5bc2c7d9043e28d4b7762900df359d724dd460ccfc872eb",
+          "size": 393
+        },
+        {
+          "path": "starter/en/acknowledgments.md",
+          "sha256": "7cf4f9ebc67f5dcf48974715dfda867db2c46bad1bfca2d8c5198f7488a850e0",
+          "size": 63
+        },
+        {
+          "path": "starter/en/conclusions.md",
+          "sha256": "7ecb7a205b656a5e7c66a6849c496b59fb781522d7ef774071def286028066b1",
+          "size": 490
+        },
+        {
+          "path": "starter/en/cover.md",
+          "sha256": "202e179659224120780bce285caf5e347dd44d5c3ffed7d30f55363b79aa74a0",
+          "size": 607
+        },
+        {
+          "path": "starter/en/form-note.md",
+          "sha256": "6127a5b2c7f61fb52386dcb5d221f8ea06a766e8b751f80ee54b18cea3969b73",
+          "size": 126
+        },
+        {
+          "path": "starter/en/form.md",
+          "sha256": "349cdbf3dd3fe50990a52459de27838fd30506d137fcd9975c1d2413a065e951",
+          "size": 336
+        },
+        {
+          "path": "starter/en/introduction.md",
+          "sha256": "bf4271b47f85ab2db90eef68558f11be8cf72cf597d5be1f7a91c97b4cf266f9",
+          "size": 529
+        },
+        {
+          "path": "starter/en/methodology.md",
+          "sha256": "2c5f999bd5b570cb48fc7b5495bb04db14b13ec51ade467a8fe0425aff25730b",
+          "size": 490
+        },
+        {
+          "path": "starter/en/references.md",
+          "sha256": "128c41f78eb1c20a01e4babeb721951e88a8e56c711793f45a456197d7225a59",
+          "size": 286
+        },
+        {
+          "path": "starter/en/results-and-discussion.md",
+          "sha256": "feb858271fdeb3fa361aa04935c40d4af0616fc48503bbe8a475eabc11f7ddc6",
+          "size": 566
+        },
+        {
+          "path": "starter/es/abstract.md",
+          "sha256": "39dd11a1d8d528498419c76effdb6ad3e065277e9b01b57cdfbc6cbc6354c8b0",
+          "size": 434
+        },
+        {
+          "path": "starter/es/acknowledgments.md",
+          "sha256": "3cad0deade20d27a5483c813cecab98b4dafb4831b3f7548e6117af4ef0b3bbb",
+          "size": 66
+        },
+        {
+          "path": "starter/es/conclusions.md",
+          "sha256": "3a2b1e0bd69b2a680312fe8ba964d06b0f75b1a5a0f8339bb81e86e89a98e04a",
+          "size": 493
+        },
+        {
+          "path": "starter/es/cover.md",
+          "sha256": "c5194febdda1462fc6ec0c7426f5c2d382dad8228a16af103b46996b190be49d",
+          "size": 620
+        },
+        {
+          "path": "starter/es/form-note.md",
+          "sha256": "3ae51d97d2c89b8ce36857639e52ae5deaedec06eb6f313a8c323088245756ed",
+          "size": 130
+        },
+        {
+          "path": "starter/es/form.md",
+          "sha256": "472def0e4129350ce5092b02b9d47c59f2c5df977d9d65147ae34be97acb6307",
+          "size": 340
+        },
+        {
+          "path": "starter/es/introduction.md",
+          "sha256": "090da204cbc550103791692aee2056aeca4f1e1f812fce74f63c39d14fa4587f",
+          "size": 547
+        },
+        {
+          "path": "starter/es/methodology.md",
+          "sha256": "76e25e234fab4119e00edf3aae96b7026270de5c187d7db3f2f3fd20ae3a7f6c",
+          "size": 493
+        },
+        {
+          "path": "starter/es/references.md",
+          "sha256": "128c41f78eb1c20a01e4babeb721951e88a8e56c711793f45a456197d7225a59",
+          "size": 286
+        },
+        {
+          "path": "starter/es/results-and-discussion.md",
+          "sha256": "be6c8d95e26e776db58be1b06eacbafd5fd1f8ee81e79d44cb4712d4898a9857",
+          "size": 587
+        },
+        {
+          "path": "typst/template.typ",
+          "sha256": "ad91e94684c5f3aed01400a2f7c98121982295c7086b82602fb5e675f47c44bc",
+          "size": 6639
+        }
+      ]
     }
   ]
 }
